@@ -1,3063 +1,7 @@
 {
  "version": 1,
- "generated_at": "2026-12-05T04:15:47Z",
+ "generated_at": "2026-12-06T04:16:35Z",
  "sentences": [
-  {
-   "id": "94ef5e3615fdc384",
-   "jp": "[森|もり]には[木|き]が[沢山|たくさん]あります。",
-   "en": "There are a lot of trees in the forest.",
-   "target": "沢山",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "167ba58c0b186529",
-   "jp": "[息子|むすこ]から[毎月|まいつき][連絡|れんらく]が[来|く]る。",
-   "en": "My son gets in touch every month.",
-   "target": "息子",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "80b24fa1dd61dfb0",
-   "jp": "[若|わか]い[人|ひと]の[感覚|かんかく]は[私|わたし]と[違|ちが]う。",
-   "en": "Young people's sensibilities are different from mine.",
-   "target": "感覚",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "e0e32bde3f470025",
-   "jp": "[彼女|かのじょ]は[深|ふか]い[息|いき]をした。",
-   "en": "She took a deep breath.",
-   "target": "深い",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "471a4345ac78cbbf",
-   "jp": "[料理|りょうり]の[経験|けいけん]は[全然|ぜんぜん]ありません。",
-   "en": "I have no cooking experience at all.",
-   "target": "経験",
-   "tier": "new",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "20874be5a5177967",
-   "jp": "[母|はは]が[作|つく]った[服|ふく]を[着|き]た。",
-   "en": "I wore the clothes my mother made.",
-   "target": "着る",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "58bc979f6bed9b47",
-   "jp": "[席|せき]を[移動|いどう]してもいいですか。",
-   "en": "May I move to another seat?",
-   "target": "移動",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "4643cc57cf2705ba",
-   "jp": "[勉強|べんきょう]は[嫌|きら]いじゃないよ。",
-   "en": "I don't dislike studying.",
-   "target": "嫌い",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "63b2ec11d5de05df",
-   "jp": "[彼|かれ]は[他|ほか]の[女性|じょせい]と[結婚|けっこん]した。",
-   "en": "He married another woman.",
-   "target": "他",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "82a8cd14678cb442",
-   "jp": "[母|はは]から[急|きゅう]に[連絡|れんらく]が[来|き]た。",
-   "en": "I suddenly heard from my mother.",
-   "target": "急",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "21e097bb49bdc4c2",
-   "jp": "[彼|かれ]の[話|はなし]はほとんど[分|わ]からなかった。",
-   "en": "I hardly understood what he said.",
-   "target": "ほとんど",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "8230a9e93cdda1dc",
-   "jp": "[母|はは]の[声|こえ]が[記憶|きおく]から[消|き]えない。",
-   "en": "My mother's voice won't fade from my memory.",
-   "target": "記憶",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "38d3ce6918cd3e49",
-   "jp": "[木|き]に[服|ふく]を[掛|か]けて、[海|うみ]で[遊|あそ]んだ。",
-   "en": "I hung my clothes on a tree and played in the sea.",
-   "target": "掛ける",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "9fe5fc9e9314a3f8",
-   "jp": "この[質問|しつもん]に[答|こた]えるのは[難|むずか]しい。",
-   "en": "This question is hard to answer.",
-   "target": "答える",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "66ce645ae586e578",
-   "jp": "[事件|じけん]について[詳|くわ]しく[教|おし]えてください。",
-   "en": "Please tell me about the incident in detail.",
-   "target": "詳しい",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "88898fe3dd93d2be",
-   "jp": "この[道|みち]は[多|おお]くの[人|ひと]が[利用|りよう]しています。",
-   "en": "Many people use this road.",
-   "target": "利用",
-   "tier": "new",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "373cb039bb02fb52",
-   "jp": "[頭|あたま]を[上|あ]げてください。",
-   "en": "Please raise your head.",
-   "target": "頭",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "1f047b8810b773fa",
-   "jp": "[何|なに]が[要|い]るか[教|おし]えてください。",
-   "en": "Please tell me what you need.",
-   "target": "要る",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "6c2351ea511e2b85",
-   "jp": "[体|からだ]に[気|き]をつけてください。",
-   "en": "Please take care of yourself.",
-   "target": "体",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "feda6f8e2713ae13",
-   "jp": "[詳|くわ]しい[話|はなし]は[明日|あした]しましょう。",
-   "en": "Let's go over the details tomorrow.",
-   "target": "詳しい",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "ba02bb6aaba90cc9",
-   "jp": "[事情|じじょう]を[聞|き]いて、[彼|かれ]を[許|ゆる]した。",
-   "en": "After hearing the circumstances, I forgave him.",
-   "target": "事情",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "c46cbd9b74c027f6",
-   "jp": "ここなら[安心|あんしん]して[眠|ねむ]れる。",
-   "en": "I can sleep peacefully here.",
-   "target": "安心",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "2772b8883c2f9c29",
-   "jp": "[甘|あま]い[物|もの]を[口|くち]に[入|い]れると、[元気|げんき]になる。",
-   "en": "When I put something sweet in my mouth, I perk up.",
-   "target": "入れる",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "b437b450e7d0fc8f",
-   "jp": "[朝|あさ]の[光|ひかり]が[部屋|へや]に[入|はい]ってきた。",
-   "en": "The morning light came into the room.",
-   "target": "朝",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "b806a2d3f82c3253",
-   "jp": "[森|もり]の[中|なか]で[何|なに]かが[動|うご]いた。",
-   "en": "Something moved in the forest.",
-   "target": "動く",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "4157f85fe8e77fa5",
-   "jp": "[答|こた]えはもう[決|き]めましたか。",
-   "en": "Have you decided on your answer yet?",
-   "target": "決める",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "b345570accc409f0",
-   "jp": "[息子|むすこ]は[先生|せんせい]になることを[望|のぞ]んでいる。",
-   "en": "My son hopes to become a teacher.",
-   "target": "望む",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "d67204397a177f49",
-   "jp": "[道|みち]に[物|もの]を[捨|す]てないでください。",
-   "en": "Please don't throw things on the street.",
-   "target": "捨てる",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "8f12c412121587d3",
-   "jp": "[肉|にく]に[少|すこ]し[味|あじ]を[付|つ]けてください。",
-   "en": "Please season the meat a little.",
-   "target": "付ける",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "5584afc3d6945eef",
-   "jp": "[母|はは]の[料理|りょうり]は[優|やさ]しい[味|あじ]がする。",
-   "en": "My mother's cooking has a gentle flavor.",
-   "target": "味",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "34f26bab0c78bfe3",
-   "jp": "[窓|まど]から[外|そと]を[眺|なが]めるのが[好|す]きです。",
-   "en": "I like gazing outside from the window.",
-   "target": "窓",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "feaf1b43149df8a9",
-   "jp": "[倒|たお]れた[友達|ともだち]を[部屋|へや]まで[運|はこ]んだ。",
-   "en": "I carried my friend, who had collapsed, to the room.",
-   "target": "運ぶ",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "f520f3666396fa31",
-   "jp": "[先輩|せんぱい]にいい[情報|じょうほう]をもらった。",
-   "en": "I got some good information from my senior.",
-   "target": "もらう",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "bf7505325e7a1e29",
-   "jp": "[暇|ひま]だから、[町|まち]を[歩|ある]いてきた。",
-   "en": "I had nothing to do, so I went for a walk around town.",
-   "target": "暇",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "3b3d49e281e9656a",
-   "jp": "[夏|なつ]になると、[海|うみ]に[人|ひと]が[集|あつ]まる。",
-   "en": "When summer comes, people gather at the sea.",
-   "target": "夏",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "85ba8efc5f8d906c",
-   "jp": "[父|ちち]は[毎日|まいにち][六時|ろくじ]に[帰|かえ]ってくる。",
-   "en": "My father comes home at six o'clock every day.",
-   "target": "時",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "3a1b2ae47f32131d",
-   "jp": "[昨日|きのう][送|おく]った[物|もの]は[届|とど]きましたか。",
-   "en": "Did the thing I sent yesterday arrive?",
-   "target": "送る",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "daa8c454ccc16dcf",
-   "jp": "[私|わたし]たちは[同|おな]じ[町|まち]に[住|す]んでいる。",
-   "en": "We live in the same town.",
-   "target": "住む",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "35484e37f58c1d5a",
-   "jp": "[彼|かれ]の[顔|かお]はよく[覚|おぼ]えていない。",
-   "en": "I don't really remember his face.",
-   "target": "覚える",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "c1a9d66f6736bd5a",
-   "jp": "[今朝|けさ]から[妙|みょう]に[体|からだ]が[重|おも]い。",
-   "en": "My body has felt strangely heavy since this morning.",
-   "target": "妙",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "9a2420c25c02ed50",
-   "jp": "[母|はは]は[泣|な]いている[子供|こども]を[抱|だ]いた。",
-   "en": "My mother held the crying child in her arms.",
-   "target": "抱く",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "053a9d95c6f95fb3",
-   "jp": "[彼女|かのじょ]はその[情報|じょうほう]を[誰|だれ]にも[伝|つた]えなかった。",
-   "en": "She didn't pass that information on to anyone.",
-   "target": "情報",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "c70e605fd8b59738",
-   "jp": "[仕事|しごと]が[終|お]わったら、すぐ[報告|ほうこく]してください。",
-   "en": "Please report as soon as the work is done.",
-   "target": "報告",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "cdfdc0859c175e7f",
-   "jp": "[子供|こども]にも[理解|りかい]できるように[説明|せつめい]した。",
-   "en": "I explained it so that even a child could understand.",
-   "target": "理解",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "4b547f2344ef4971",
-   "jp": "[以前|いぜん][教|おし]えた[場所|ばしょ]に[来|き]てください。",
-   "en": "Please come to the place I told you about before.",
-   "target": "以前",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "829ced8e8e5bd66c",
-   "jp": "[彼女|かのじょ]の[覚悟|かくご]に[誰|だれ]も[何|なに]も[言|い]えなかった。",
-   "en": "Faced with her resolve, nobody could say anything.",
-   "target": "覚悟",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "52d01adfdee2e5d5",
-   "jp": "[仲間|なかま]を[連|つ]れて[村|むら]に[戻|もど]った。",
-   "en": "I went back to the village with my companions.",
-   "target": "連れる",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "ca323f5f650d7b1b",
-   "jp": "[扉|とびら]に[耳|みみ]を[付|つ]けて[音|おと]を[聞|き]いた。",
-   "en": "I put my ear to the door and listened.",
-   "target": "扉",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "bb9e775abc77a370",
-   "jp": "この[部屋|へや]は[誰|だれ]でも[利用|りよう]できます。",
-   "en": "Anyone can use this room.",
-   "target": "利用",
-   "tier": "new",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "643aee7036f66374",
-   "jp": "[隣|となり]に[住|す]んでいる[人|ひと]は[先生|せんせい]です。",
-   "en": "The person who lives next door is a teacher.",
-   "target": "住む",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "44cae97399b48d1e",
-   "jp": "[貴族|きぞく]の[男|おとこ]は[町|まち]の[人|ひと]を[無視|むし]した。",
-   "en": "The noble man ignored the townspeople.",
-   "target": "貴族",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "e80d1707307b7935",
-   "jp": "[彼|かれ]は[突然|とつぜん][名前|なまえ]を[呼|よ]ばれて[驚|おどろ]いた。",
-   "en": "He was startled when his name was suddenly called.",
-   "target": "突然",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "2676c34fe55526da",
-   "jp": "[周囲|しゅうい]を[気|き]にしないで、[自由|じゆう]に[話|はな]してください。",
-   "en": "Don't worry about the people around you; speak freely.",
-   "target": "周囲",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "579dad128dd3a871",
-   "jp": "[上|うえ]から[石|いし]が[落|お]ちてきて[危|あぶ]なかった。",
-   "en": "A stone fell from above, and it was a close call.",
-   "target": "危ない",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "f4c08a4ff13507cd",
-   "jp": "[道|みち]で[昔|むかし]の[友達|ともだち]に[会|あ]った。",
-   "en": "I ran into an old friend on the road.",
-   "target": "道",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "08efab27edf230d7",
-   "jp": "[彼|かれ]は[優|やさ]し[過|す]ぎて、[断|ことわ]ることが[出来|でき]ない。",
-   "en": "He's too kind to say no.",
-   "target": "過ぎる",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "4b17410219071916",
-   "jp": "[彼女|かのじょ]は[魔法|まほう]の[能力|のうりょく]を[持|も]っている。",
-   "en": "She has magical powers.",
-   "target": "持つ",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "80b83c41b1305dfc",
-   "jp": "このご[飯|はん]は[優|やさ]しい[味|あじ]がする。",
-   "en": "This food has a gentle taste.",
-   "target": "優しい",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "ee7d40ef8b897a3f",
-   "jp": "[酷|ひど]い[熱|ねつ]で[学校|がっこう]を[休|やす]んだ。",
-   "en": "I stayed home from school with a terrible fever.",
-   "target": "酷い",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "737a0961c99434c4",
-   "jp": "[昨日|きのう]、[先輩|せんぱい]に[料理|りょうり]を[教|おし]えてもらった。",
-   "en": "Yesterday, my senior taught me how to cook.",
-   "target": "昨日",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "3f390c4c9c89aeda",
-   "jp": "[兄|あに]は[自分|じぶん]が[悪|わる]かったと[素直|すなお]に[認|みと]めた。",
-   "en": "My older brother honestly admitted he was in the wrong.",
-   "target": "認める",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "7afe13f97b2ae447",
-   "jp": "[彼女|かのじょ]の[笑顔|えがお]を[想像|そうぞう]して、[嬉|うれ]しくなった。",
-   "en": "Picturing her smile made me happy.",
-   "target": "想像",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "578dd1caac503a76",
-   "jp": "[彼|かれ]は[本当|ほんとう]の[事|こと]を[知|し]らない。",
-   "en": "He doesn't know the truth.",
-   "target": "事",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "b7ed27c779d84a15",
-   "jp": "[命|いのち]を[大切|たいせつ]にしてください。",
-   "en": "Please value your life.",
-   "target": "命",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "135787132309ab96",
-   "jp": "[冬|ふゆ]が[終|お]わる[気配|けはい]はまだない。",
-   "en": "There's no sign yet of winter ending.",
-   "target": "気配",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "ebd34bdac05751d0",
-   "jp": "[闇|やみ]が[町|まち]の[光|ひかり]を[奪|うば]った。",
-   "en": "The darkness took the town's light.",
-   "target": "奪う",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "ecda63be7c5ffc2f",
-   "jp": "[山|やま]の[向|む]こうには[何|なに]があるのだろう。",
-   "en": "I wonder what's on the other side of the mountain.",
-   "target": "向こう",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "0b4f2ce8c82f2bcc",
-   "jp": "ずっと[流|なが]れる[水|みず]を[眺|なが]めていた。",
-   "en": "I spent a long time gazing at the flowing water.",
-   "target": "眺める",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "e30dfcfa5c77b55c",
-   "jp": "ふと[気付|きづ]くと、もう[夜|よる]だった。",
-   "en": "When I suddenly noticed, it was already night.",
-   "target": "ふと",
-   "tier": "new",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "ee827eaa360401b1",
-   "jp": "すぐに[確認|かくにん][致|いた]します。",
-   "en": "I'll check on it right away.",
-   "target": "致す",
-   "tier": "new",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "727000117c306b84",
-   "jp": "[彼|かれ]は[表情|ひょうじょう]を[変|か]えずに[答|こた]えた。",
-   "en": "He answered without changing his expression.",
-   "target": "表情",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "25ef77f70578d3e0",
-   "jp": "[通|とお]りで[昔|むかし]の[友達|ともだち]に[会|あ]った。",
-   "en": "I ran into an old friend on the street.",
-   "target": "通り",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "fbf06384685e3b5f",
-   "jp": "その[話|はなし]は[全|まった]く[知|し]らなかった。",
-   "en": "I had no idea at all about that.",
-   "target": "全く",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "c36a9d8e8d18e009",
-   "jp": "[君|きみ]が[来|こ]ないなんて、[残念|ざんねん]だなあ。",
-   "en": "It's too bad you're not coming.",
-   "target": "残念",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "6f718ad2407de507",
-   "jp": "[事実|じじつ]を[知|し]るのが[怖|こわ]い。",
-   "en": "I'm scared to learn the truth.",
-   "target": "事実",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "e83eb464268f168b",
-   "jp": "[明日|あした]の[準備|じゅんび]をしてから[寝|ね]ます。",
-   "en": "I'll get ready for tomorrow and then go to bed.",
-   "target": "準備",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "c927986b06897cba",
-   "jp": "そもそも[彼女|かのじょ]は[結婚|けっこん]する[気|き]がない。",
-   "en": "She has no intention of getting married in the first place.",
-   "target": "そもそも",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "5a58549acf1f59b6",
-   "jp": "[熱|あつ]い[料理|りょうり]をゆっくり[食|た]べた。",
-   "en": "I slowly ate the hot food.",
-   "target": "熱い",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "a072e5c10fa2c90b",
-   "jp": "[彼|かれ]の[状態|じょうたい]が[急|きゅう]に[変|か]わった。",
-   "en": "His condition suddenly changed.",
-   "target": "状態",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "14d8a0a362bda98d",
-   "jp": "[誰|だれ]が[行|い]くか、まだ[決|き]まっていない。",
-   "en": "It hasn't been decided yet who will go.",
-   "target": "決まる",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "1ea15f28a930a79d",
-   "jp": "[君|きみ]の[力|ちから]が[要|い]るんだ。",
-   "en": "I need your strength.",
-   "target": "要る",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "fb9a9da13441d874",
-   "jp": "[来月|らいげつ]の[始|はじ]めに[日本|にほん]へ[行|い]きます。",
-   "en": "I'm going to Japan at the beginning of next month.",
-   "target": "始め",
-   "tier": "new",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "93754a722b0194ba",
-   "jp": "[闇|やみ]の[中|なか]から[何|なに]かが[私|わたし]たちを[襲|おそ]った。",
-   "en": "Something attacked us from out of the darkness.",
-   "target": "襲う",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "6c8e6129ce1e60e3",
-   "jp": "[彼|かれ]に[何|なに]を[言|い]っても[無駄|むだ]だ。",
-   "en": "Whatever you say to him is useless.",
-   "target": "無駄",
-   "tier": "new",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "063b6999f24934e8",
-   "jp": "[部屋|へや]に[誰|だれ]もいないことを[確認|かくにん]した。",
-   "en": "I confirmed that no one was in the room.",
-   "target": "確認",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "0cf105fda35921a5",
-   "jp": "[彼|かれ]は[奪|うば]った[金|かね]を[村|むら]に[返|かえ]した。",
-   "en": "He returned the money he had stolen to the village.",
-   "target": "返す",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "bea4c44a7fc60b9d",
-   "jp": "[夏|なつ]は[毎年|まいとし][家族|かぞく]と[海|うみ]へ[行|い]く。",
-   "en": "Every summer I go to the sea with my family.",
-   "target": "夏",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "65c108a0ed821a8d",
-   "jp": "[彼女|かのじょ]は[嬉|うれ]しそうに[成功|せいこう]を[報告|ほうこく]した。",
-   "en": "She happily reported her success.",
-   "target": "報告",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "272f1fa9027ce0bf",
-   "jp": "[一体|いったい]なぜ[彼|かれ]は[嘘|うそ]をついたんだろう。",
-   "en": "Why on earth did he lie?",
-   "target": "一体",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "eaff5cb00c9e472e",
-   "jp": "[父|ちち]は[私|わたし]の[結婚|けっこん]を[許|ゆる]さなかった。",
-   "en": "My father didn't permit my marriage.",
-   "target": "許す",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "70281760a41a1211",
-   "jp": "[弟|おとうと]を[納得|なっとく]させるのは[難|むずか]しい。",
-   "en": "It's hard to get my little brother to accept it.",
-   "target": "納得",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "d687ce05a3f16f04",
-   "jp": "この[話|はなし]には[深|ふか]い[意味|いみ]がある。",
-   "en": "This story has a deep meaning.",
-   "target": "深い",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "bdb8305624487e9b",
-   "jp": "この[練習|れんしゅう]は[本当|ほんとう]に[効果|こうか]がありますか。",
-   "en": "Does this practice really have any effect?",
-   "target": "効果",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "4070204a61c28d75",
-   "jp": "[誰|だれ]が[窓|まど]を[開|あ]けたの？",
-   "en": "Who opened the window?",
-   "target": "誰",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "289b99d5f514d54d",
-   "jp": "その[瞬間|しゅんかん]、[全身|ぜんしん]の[力|ちから]が[抜|ぬ]けた。",
-   "en": "At that moment, all the strength drained from my whole body.",
-   "target": "全身",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "94d928340a5680a6",
-   "jp": "[息子|むすこ]の[名前|なまえ]は[父|ちち]が[決|き]めた。",
-   "en": "My father chose my son's name.",
-   "target": "息子",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "043ed75c069d6cb3",
-   "jp": "この[距離|きょり]なら[走|はし]って[行|い]ける。",
-   "en": "At this distance, I can run there.",
-   "target": "距離",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "59191a2a32b37cfd",
-   "jp": "[彼|かれ]は[表情|ひょうじょう]を[変|か]えずに[話|はなし]を[聞|き]いた。",
-   "en": "He listened to the story without changing his expression.",
-   "target": "表情",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "b0c8d1b8aca60daf",
-   "jp": "[約束|やくそく]の[時間|じかん]を[過|す]ぎても、[彼|かれ]は[来|こ]なかった。",
-   "en": "Even after the agreed time had passed, he didn't come.",
-   "target": "約束",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "601448fc2a222212",
-   "jp": "おばあさんは[山|やま]の[村|むら]で[静|しず]かに[暮|く]らしている。",
-   "en": "My grandmother lives quietly in a mountain village.",
-   "target": "暮らす",
-   "tier": "new",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "94b503ac4dfcb289",
-   "jp": "[戦|たたか]いの[前|まえ]に[武器|ぶき]を[準備|じゅんび]した。",
-   "en": "We got our weapons ready before the battle.",
-   "target": "戦い",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "86ed5ce895ed58d6",
-   "jp": "[敵|てき]は[村|むら]のお[金|かね]を[全部|ぜんぶ][奪|うば]った。",
-   "en": "The enemy took all of the village's money.",
-   "target": "奪う",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "4d499e04d58bd879",
-   "jp": "[友達|ともだち]から[返事|へんじ]が[届|とど]いて[嬉|うれ]しかった。",
-   "en": "I was glad when my friend's reply arrived.",
-   "target": "嬉しい",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "7eb8f1118e1df72e",
-   "jp": "この[店|みせ]は[生徒|せいと]がよく[利用|りよう]する。",
-   "en": "Students often use this shop.",
-   "target": "利用",
-   "tier": "new",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "0e2162c3d69888e1",
-   "jp": "[一応|いちおう]、[明日|あした]の[予定|よてい]を[確認|かくにん]しておきます。",
-   "en": "Just in case, I'll check tomorrow's schedule.",
-   "target": "一応",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "938c9deaa6357b23",
-   "jp": "あの[店|みせ]の[料理|りょうり]は[母|はは]の[味|あじ]に[似|に]ている。",
-   "en": "That restaurant's food tastes like my mother's cooking.",
-   "target": "似る",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "fbcf3a731009fa9b",
-   "jp": "[彼女|かのじょ]を[愛|あい]していると、やっと[言|い]えた。",
-   "en": "I was finally able to tell her that I love her.",
-   "target": "愛する",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "ff5e9dcd5e67be23",
-   "jp": "ふと[窓|まど]の[外|そと]を[見|み]ると、[彼|かれ]が[立|た]っていた。",
-   "en": "When I happened to glance out the window, he was standing there.",
-   "target": "ふと",
-   "tier": "new",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "d6fa5485b7a9447c",
-   "jp": "[音|おと]が[小|ちい]さくて[聞|き]こえない。",
-   "en": "The sound is too quiet to hear.",
-   "target": "音",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "fd3e04680d8d31d3",
-   "jp": "[彼|かれ]はその[噂|うわさ]を[否定|ひてい]した。",
-   "en": "He denied the rumor.",
-   "target": "否定",
-   "tier": "new",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "bf9826d19cbccdd3",
-   "jp": "[彼|かれ]は[私|わたし]の[話|はなし]を[聞|き]いて、ゆっくり[頷|うなず]いた。",
-   "en": "He listened to what I said and slowly nodded.",
-   "target": "頷く",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "2a6a92370e405461",
-   "jp": "あの[夏|なつ]の[記憶|きおく]を[忘|わす]れたくない。",
-   "en": "I don't want to forget my memories of that summer.",
-   "target": "記憶",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "92d6134eea09596d",
-   "jp": "この[店|みせ]は[綺麗|きれい]な[花|はな]を[売|う]っている。",
-   "en": "This shop sells beautiful flowers.",
-   "target": "売る",
-   "tier": "new",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "d0918c71a2b6a0b9",
-   "jp": "[彼女|かのじょ]の[声|こえ]は[凄|すご]く[綺麗|きれい]だ。",
-   "en": "Her voice is really beautiful.",
-   "target": "凄い",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "4e0804bb694b76cf",
-   "jp": "[体|からだ]が[痛|いた]くても、[彼|かれ]は[働|はたら]き[続|つづ]けた。",
-   "en": "Even though his body hurt, he kept working.",
-   "target": "働く",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "94e413d151dac19e",
-   "jp": "[強|つよ]い[風|かぜ]を[顔|かお]に[受|う]けた。",
-   "en": "I felt a strong wind hit my face.",
-   "target": "受ける",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "00859705aa82acbf",
-   "jp": "[今年|ことし]は[友達|ともだち]がたくさん[増|ふ]えた。",
-   "en": "I made a lot of new friends this year.",
-   "target": "今年",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "4a10c8857065af44",
-   "jp": "[彼|かれ]の[返事|へんじ]が[届|とど]くまで[一年|いちねん]かかった。",
-   "en": "It took a year for his reply to arrive.",
-   "target": "かかる",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "9b586899c84b59a7",
-   "jp": "みんなが[喜|よろこ]んでくれて[嬉|うれ]しい。",
-   "en": "I'm glad everyone was so happy.",
-   "target": "喜ぶ",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "334bef89dead2f4c",
-   "jp": "[彼女|かのじょ]が[日本|にほん]を[離|はな]れて[三年|さんねん]になる。",
-   "en": "It's been three years since she left Japan.",
-   "target": "離れる",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "ca23053605c7feec",
-   "jp": "[自分|じぶん]の[目|め]で[確認|かくにん]したい。",
-   "en": "I want to check it with my own eyes.",
-   "target": "自分",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "6ccfe8e6519fa9a5",
-   "jp": "[妹|いもうと]は[来月|らいげつ]、[子供|こども]を[生|う]む[予定|よてい]です。",
-   "en": "My younger sister is due to have her baby next month.",
-   "target": "生む",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "d7ec82639cf3dd57",
-   "jp": "この[問題|もんだい]について、[先生|せんせい]に[質問|しつもん]した。",
-   "en": "I asked the teacher about this problem.",
-   "target": "問題",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "30d44dde7707524a",
-   "jp": "[返事|へんじ]が[遅|おそ]いので[心配|しんぱい]しています。",
-   "en": "I'm worried because the reply is taking so long.",
-   "target": "遅い",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "af999bfd1eb66dfe",
-   "jp": "[安心|あんしん]するのはまだ[早|はや]い。",
-   "en": "It's too early to relax.",
-   "target": "安心",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "84fad9f3558c00c2",
-   "jp": "[頭|あたま]の[痛|いた]みがなかなか[消|き]えない。",
-   "en": "My headache just won't go away.",
-   "target": "痛み",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "6b5eec2841828079",
-   "jp": "[自然|しぜん]の[力|ちから]はとても[強|つよ]い。",
-   "en": "The power of nature is very strong.",
-   "target": "自然",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "65164be790ecd841",
-   "jp": "[席|せき]に[座|すわ]って[待|ま]ちましょう。",
-   "en": "Let's sit down and wait.",
-   "target": "待つ",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "40e7c8a5b6228d73",
-   "jp": "[毎日|まいにち][日本語|にほんご]の[会話|かいわ]を[練習|れんしゅう]しています。",
-   "en": "I practice Japanese conversation every day.",
-   "target": "練習",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "093b20d3f89690f9",
-   "jp": "[彼|かれ]の[表情|ひょうじょう]に[変化|へんか]はなかった。",
-   "en": "His expression didn't change at all.",
-   "target": "変化",
-   "tier": "new",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "51a58dbadc0cdb56",
-   "jp": "[静|しず]かな[場所|ばしょ]で[落|お]ち[着|つ]いて[勉強|べんきょう]したい。",
-   "en": "I want to study calmly somewhere quiet.",
-   "target": "落ち着く",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "1dc06874b9f6d26b",
-   "jp": "[家族|かぞく]と[一緒|いっしょ]に[暮|く]らしています。",
-   "en": "I live together with my family.",
-   "target": "暮らす",
-   "tier": "new",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "600c2d6259bba6b5",
-   "jp": "この[扉|とびら]は[重|おも]くて[動|うご]かない。",
-   "en": "This door is heavy and won't move.",
-   "target": "動く",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "af118e5b5bcb2e54",
-   "jp": "[黒|くろ]い[石|いし]を[彼女|かのじょ]に[渡|わた]した。",
-   "en": "I handed her a black stone.",
-   "target": "石",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "89f8672785811485",
-   "jp": "[朝|あさ]の[海|うみ]が[白|しろ]く[輝|かがや]いている。",
-   "en": "The morning sea is shining white.",
-   "target": "輝く",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "9518c6976ee33997",
-   "jp": "[彼女|かのじょ]が[頷|うなず]くまで[待|ま]った。",
-   "en": "I waited until she nodded.",
-   "target": "頷く",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "0f21c78e7ece9e1d",
-   "jp": "[私|わたし]の[夢|ゆめ]を[否定|ひてい]しないでください。",
-   "en": "Please don't deny my dream.",
-   "target": "否定",
-   "tier": "new",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "59a618b7cce2ce0f",
-   "jp": "[練習|れんしゅう]は[毎日|まいにち][学校|がっこう]で[行|おこな]われる。",
-   "en": "Practice is held at school every day.",
-   "target": "行う",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "6442bedc659acb36",
-   "jp": "[君|きみ]の[人生|じんせい]はまだ[始|はじ]まったばかりだ。",
-   "en": "Your life has only just begun.",
-   "target": "人生",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "beae76d2650a4748",
-   "jp": "[私|わたし]も[一緒|いっしょ]に[乗|の]っていいですか。",
-   "en": "May I ride with you too?",
-   "target": "乗る",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "b5f7848156115047",
-   "jp": "[道|みち]の[途中|とちゅう]で[敵|てき]が[現|あらわ]れた。",
-   "en": "An enemy appeared partway along the road.",
-   "target": "現れる",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "488806986bb3d614",
-   "jp": "[昨日|きのう]の[夜|よる]、[凄|すご]い[音|おと]が[聞|き]こえた。",
-   "en": "Last night I heard a tremendous noise.",
-   "target": "凄い",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "371f9c316767bedc",
-   "jp": "[彼|かれ]はその[問題|もんだい]を[軽|かる]く[考|かんが]えている。",
-   "en": "He is taking that problem lightly.",
-   "target": "軽い",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "dcae63a29d9b4d2a",
-   "jp": "[昔|むかし]と[味|あじ]が[変|か]わった。",
-   "en": "The taste has changed from how it used to be.",
-   "target": "味",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "0af5fe794a331bf6",
-   "jp": "[報告|ほうこく]は[明日|あした]まで[待|ま]ってください。",
-   "en": "Please wait until tomorrow for the report.",
-   "target": "報告",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "6cee850c4c491921",
-   "jp": "[冬|ふゆ]の[村|むら]の[生活|せいかつ]は[厳|きび]しい。",
-   "en": "Life in the village in winter is harsh.",
-   "target": "生活",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "f337fae14bf735ed",
-   "jp": "[通|とお]りに[白|しろ]い[花|はな]が[並|なら]んでいる。",
-   "en": "White flowers are lined up along the street.",
-   "target": "通り",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "305ea38c16fb8eae",
-   "jp": "[余|あま]りは[捨|す]てないでください。",
-   "en": "Please don't throw away the leftovers.",
-   "target": "余り",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "e5d46395a2a0f7ca",
-   "jp": "[自由|じゆう]に[席|せき]を[選|えら]んでください。",
-   "en": "Please choose any seat you like.",
-   "target": "自由",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "0968c433f933f4e6",
-   "jp": "[振|ふ]り[返|かえ]ると、[彼女|かのじょ]が[立|た]っていた。",
-   "en": "When I turned around, she was standing there.",
-   "target": "振り返る",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "2907e74d1f238092",
-   "jp": "[彼|かれ]は[一瞬|いっしゅん]で[消|き]えた。",
-   "en": "He vanished in an instant.",
-   "target": "一瞬",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "feccc4336c65bba2",
-   "jp": "[父|ちち]は[勉強|べんきょう]について[厳|きび]しい[人|ひと]です。",
-   "en": "My father is strict about studying.",
-   "target": "厳しい",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "f9fccd20fe8453ad",
-   "jp": "この[本|ほん]は[始|はじ]めが[一番|いちばん][面白|おもしろ]い。",
-   "en": "The beginning of this book is the most interesting part.",
-   "target": "始め",
-   "tier": "new",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "2d1662a401b02871",
-   "jp": "[熱|ねつ]で[倒|たお]れて、[学校|がっこう]を[休|やす]んだ。",
-   "en": "I collapsed with a fever and stayed home from school.",
-   "target": "倒れる",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "6bcbeb55c63808e2",
-   "jp": "[彼|かれ]は[正直|しょうじき]に[全部|ぜんぶ][話|はな]した。",
-   "en": "He honestly told me everything.",
-   "target": "正直",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "83db552a5b1c0af4",
-   "jp": "[学校|がっこう]に[入|はい]った[頃|ころ]、[友達|ともだち]がいなかった。",
-   "en": "Around the time I started school, I had no friends.",
-   "target": "頃",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "70da4678bd2d8ec8",
-   "jp": "[母|はは]の[声|こえ]を[聞|き]いて、[心|こころ]が[落|お]ち[着|つ]いた。",
-   "en": "Hearing my mother's voice calmed my heart.",
-   "target": "落ち着く",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "15e1ab493fa20d36",
-   "jp": "[彼女|かのじょ]は[怒|おこ]って[部屋|へや]を[出|で]た。",
-   "en": "She got angry and left the room.",
-   "target": "怒る",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "53d50426bd542159",
-   "jp": "[母|はは]の[姿|すがた]を[見|み]て、[涙|なみだ]が[出|で]た。",
-   "en": "When I saw my mother, tears came to my eyes.",
-   "target": "姿",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "c4f8b33337c1939c",
-   "jp": "[十年|じゅうねん][後|ご]の[自分|じぶん]を[想像|そうぞう]した。",
-   "en": "I imagined myself ten years from now.",
-   "target": "想像",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "f93ebafc1b782381",
-   "jp": "[昨日|きのう]、[元|もと]の[仲間|なかま]に[会|あ]った。",
-   "en": "Yesterday I met my former comrades.",
-   "target": "元",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "68a19ff0f5969a7e",
-   "jp": "[子供|こども]の[頃|ころ]から[自然|しぜん]が[大好|だいす]きだ。",
-   "en": "I've loved nature since I was a child.",
-   "target": "自然",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "1279a106f800bfc0",
-   "jp": "[来年|らいねん]は[日本|にほん]に[住|す]むつもりです。",
-   "en": "I plan to live in Japan next year.",
-   "target": "来年",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "19aba517ef3b6db3",
-   "jp": "[先輩|せんぱい]の[話|はなし]を[全部|ぜんぶ][理解|りかい]するのは[難|むずか]しい。",
-   "en": "It's hard to understand everything my senior says.",
-   "target": "理解",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "70eb884bf1d09bd0",
-   "jp": "[朝|あさ]の[空気|くうき]は[冷|つめ]たい。",
-   "en": "The morning air is cold.",
-   "target": "空気",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "4e773d19f8165cba",
-   "jp": "[問題|もんだい]があったら、すぐ[連絡|れんらく]してください。",
-   "en": "If there's a problem, contact me right away.",
-   "target": "問題",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "69fc9f7771295a82",
-   "jp": "[練習|れんしゅう]を[繰|く]り[返|かえ]して、[上手|うま]くなった。",
-   "en": "By practicing over and over, I got better.",
-   "target": "繰り返す",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "1598c0bddcb34339",
-   "jp": "[誰|だれ]かに[相談|そうだん]したほうがいいよ。",
-   "en": "You should talk to someone about it.",
-   "target": "相談",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "e5365943392a9b15",
-   "jp": "[今夜|こんや]はゆっくり[眠|ねむ]ってください。",
-   "en": "Please sleep well tonight.",
-   "target": "眠る",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "636097ee6b169b64",
-   "jp": "[俺|おれ]は[絶対|ぜったい]にあいつを[許|ゆる]さない。",
-   "en": "I will never forgive that guy.",
-   "target": "許す",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "6b22c0bf27cbf95f",
-   "jp": "[今後|こんご]はもっと[早|はや]く[帰|かえ]ります。",
-   "en": "From now on, I'll come home earlier.",
-   "target": "今後",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "e529ec916ea9c668",
-   "jp": "[先生|せんせい]の[隣|となり]の[席|せき]に[座|すわ]った。",
-   "en": "I sat in the seat next to the teacher.",
-   "target": "席",
-   "tier": "new",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "41205ff7fb649b28",
-   "jp": "[軽|かる]い[気分|きぶん]で[町|まち]を[歩|ある]いた。",
-   "en": "I walked around town feeling light-hearted.",
-   "target": "軽い",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "d0e6b77ad2a26abd",
-   "jp": "[息子|むすこ]は[来月|らいげつ][学校|がっこう]に[入|はい]ります。",
-   "en": "My son starts school next month.",
-   "target": "息子",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "9ff8d9b346ea43cd",
-   "jp": "[正直|しょうじき]な[人|ひと]が[好|す]きです。",
-   "en": "I like honest people.",
-   "target": "正直",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "84d742d03c1e8901",
-   "jp": "[全員|ぜんいん]で[隣|となり]の[部屋|へや]に[移動|いどう]しよう。",
-   "en": "Let's all move to the next room.",
-   "target": "移動",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "b3fcc57c98fd0142",
-   "jp": "[彼|かれ]は[自分|じぶん]の[道|みち]を[進|すす]むと[決|き]めた。",
-   "en": "He decided to go his own way.",
-   "target": "進む",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "afbc3c0a061a70a4",
-   "jp": "[怖|こわ]くて[兄|あに]の[服|ふく]を[握|にぎ]った。",
-   "en": "I was scared, so I gripped my older brother's clothes.",
-   "target": "握る",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "7ce8b63f94fd345a",
-   "jp": "[危|あぶ]ない[時|とき]は[大|おお]きな[声|こえ]で[呼|よ]んでね。",
-   "en": "If you're ever in danger, call out loudly, okay?",
-   "target": "危ない",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "09dfc8aaf17c90d1",
-   "jp": "[背中|せなか]の[傷|きず]はもう[痛|いた]くない。",
-   "en": "The wound on my back doesn't hurt anymore.",
-   "target": "背中",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "092f20921a5d7756",
-   "jp": "[今年|ことし]は[新|あたら]しい[家|いえ]を[買|か]いたい。",
-   "en": "I want to buy a new house this year.",
-   "target": "買う",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "239cd38ca0ad362b",
-   "jp": "[去年|きょねん]の[夏|なつ]は[全然|ぜんぜん][休|やす]めなかった。",
-   "en": "Last summer I couldn't rest at all.",
-   "target": "夏",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "b5e9fd7d23d7ae95",
-   "jp": "[返事|へんじ]が[遅|おそ]くなって、すみません。",
-   "en": "Sorry for the late reply.",
-   "target": "返事",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "1224dc5de3f11d05",
-   "jp": "[沢山|たくさん]の[情報|じょうほう]が[集|あつ]まった。",
-   "en": "A lot of information has been gathered.",
-   "target": "集まる",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "6f905ebca7071a36",
-   "jp": "[春|はる]からずっと[練習|れんしゅう]を[続|つづ]けている。",
-   "en": "I've kept practicing ever since spring.",
-   "target": "続ける",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "a9a9c965694e04b6",
-   "jp": "[娘|むすめ]は[私|わたし]の[背中|せなか]で[眠|ねむ]っている。",
-   "en": "My daughter is sleeping on my back.",
-   "target": "背中",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "3553e92e3fa0fc67",
-   "jp": "[席|せき]が[足|た]りないので、[私|わたし]は[立|た]ちます。",
-   "en": "There aren't enough seats, so I'll stand.",
-   "target": "足りる",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "9c4b91622d139e75",
-   "jp": "[同|おな]じ[質問|しつもん]を[繰|く]り[返|かえ]すのは[嫌|いや]だ。",
-   "en": "I don't want to keep repeating the same question.",
-   "target": "繰り返す",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "f15c0dd77728c236",
-   "jp": "この[本|ほん]、[頂|いただ]いてもいいですか。",
-   "en": "May I have this book?",
-   "target": "頂く",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "b929b8dab12dfaa3",
-   "jp": "[彼|かれ]は[壁|かべ]に[向|む]かって[叫|さけ]んだ。",
-   "en": "He shouted at the wall.",
-   "target": "向かう",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "946dffc072b3ad1b",
-   "jp": "[今夜|こんや][八時|はちじ]に[友達|ともだち]と[会|あ]います。",
-   "en": "I'm meeting a friend at eight tonight.",
-   "target": "時",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "7b316ee810b439ec",
-   "jp": "どうしてそんなに[震|ふる]えているんですか。",
-   "en": "Why are you shaking so much?",
-   "target": "震える",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "005afd36dbfcacb3",
-   "jp": "[彼女|かのじょ]との[関係|かんけい]は[長|なが]く[続|つづ]いた。",
-   "en": "My relationship with her lasted a long time.",
-   "target": "続く",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "ec54fb5c6c07fcc6",
-   "jp": "[自分|じぶん]の[服|ふく]を[全部|ぜんぶ][売|う]った。",
-   "en": "I sold all my clothes.",
-   "target": "売る",
-   "tier": "new",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "89e7ac4e64b775af",
-   "jp": "[彼|かれ]の[態度|たいど]に[驚|おどろ]きました。",
-   "en": "I was surprised by his attitude.",
-   "target": "態度",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "d98c4235ae6dca3d",
-   "jp": "[慌|あわ]てて[席|せき]に[座|すわ]った。",
-   "en": "I hurried to my seat and sat down.",
-   "target": "慌てる",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "6710de2d845a4ebc",
-   "jp": "この[家|いえ]は[売|う]らないつもりです。",
-   "en": "I don't plan to sell this house.",
-   "target": "売る",
-   "tier": "new",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "1e4bbb1f71dc5a77",
-   "jp": "[向|む]こうの[席|せき]に[座|すわ]りましょう。",
-   "en": "Let's sit in the seats over there.",
-   "target": "向こう",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "f7b87519dd2f008d",
-   "jp": "[去年|きょねん][買|か]った[服|ふく]をまだ[着|き]ています。",
-   "en": "I'm still wearing clothes I bought last year.",
-   "target": "去年",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "7ad5ca4b39ba4808",
-   "jp": "この[問題|もんだい]は[僕|ぼく]には[無理|むり]です。",
-   "en": "This problem is impossible for me.",
-   "target": "無理",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "34d79c44ef783ad9",
-   "jp": "[一緒|いっしょ]に[働|はたら]いてみませんか。",
-   "en": "Would you like to try working together?",
-   "target": "働く",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "d66cc4a23b26507a",
-   "jp": "その[質問|しつもん]は[簡単|かんたん]すぎる。",
-   "en": "That question is too easy.",
-   "target": "質問",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "f918f513cabc8371",
-   "jp": "[彼|かれ]は[地面|じめん]に[倒|たお]れた。",
-   "en": "He collapsed onto the ground.",
-   "target": "地面",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "7c216ff2557171fc",
-   "jp": "[最近|さいきん]、[体|からだ]が[重|おも]い。",
-   "en": "My body has been feeling heavy lately.",
-   "target": "体",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "1dcac6bbd4a1a7c7",
-   "jp": "[過去|かこ]を[振|ふ]り[返|かえ]らないで、[前|まえ]に[進|すす]もう。",
-   "en": "Let's not look back on the past; let's move forward.",
-   "target": "振り返る",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "ff83b5e2730466cf",
-   "jp": "[友達|ともだち]は[全員|ぜんいん][来|き]ませんでした。",
-   "en": "None of my friends came.",
-   "target": "全員",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "ec3ddd8572ddb727",
-   "jp": "[今後|こんご]は[自分|じぶん]で[料理|りょうり]を[作|つく]ります。",
-   "en": "From now on, I'll cook for myself.",
-   "target": "今後",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "675c39ae1f86b856",
-   "jp": "[父|ちち]はやっと[私|わたし]の[考|かんが]えを[理解|りかい]した。",
-   "en": "My father finally understood my way of thinking.",
-   "target": "理解",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "fb2a56206ff20619",
-   "jp": "[石|いし]の[上|うえ]に[乗|の]って[海|うみ]を[眺|なが]めた。",
-   "en": "I stood on a rock and gazed at the sea.",
-   "target": "乗る",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "768df12c473382ef",
-   "jp": "[先生|せんせい]が[笑|わら]うのを[初|はじ]めて[見|み]た。",
-   "en": "It was the first time I saw the teacher laugh.",
-   "target": "笑う",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "667e2cf996c1d889",
-   "jp": "[彼女|かのじょ]の[過去|かこ]を[調|しら]べたい。",
-   "en": "I want to look into her past.",
-   "target": "調べる",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "dcdb5ce813a19814",
-   "jp": "あの[時|とき]、[私|わたし]を[助|たす]けてくれたのは[彼女|かのじょ]だった。",
-   "en": "It was her who helped me back then.",
-   "target": "助ける",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "95ff088d2beca747",
-   "jp": "[確|たし]か、この[道|みち]で[合|あ]っている。",
-   "en": "If I'm not mistaken, this is the right road.",
-   "target": "確か",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "82313fa267002dd7",
-   "jp": "[彼|かれ]は[私|わたし]の[目|め]を[避|さ]けた。",
-   "en": "He avoided my eyes.",
-   "target": "避ける",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "ba5ce14e9fe80bf3",
-   "jp": "[席|せき]を[後|うし]ろに[倒|たお]してもいいですか。",
-   "en": "May I recline my seat?",
-   "target": "倒す",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "5c274c7870ddf9a0",
-   "jp": "[厳|きび]しい[先生|せんせい]にもすぐ[慣|な]れた。",
-   "en": "I quickly got used to the strict teacher, too.",
-   "target": "慣れる",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "0ff0f8ac469bd95f",
-   "jp": "[部屋|へや]から[変|へん]な[匂|にお]いがする。",
-   "en": "There's a strange smell coming from the room.",
-   "target": "匂い",
-   "tier": "new",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "59f34fb8b71513ae",
-   "jp": "この[魔法|まほう]の[効果|こうか]を[調|しら]べよう。",
-   "en": "Let's look into what this magic does.",
-   "target": "調べる",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "168e0568487edc0c",
-   "jp": "[時間|じかん]を[無駄|むだ]にしないでください。",
-   "en": "Please don't waste time.",
-   "target": "無駄",
-   "tier": "new",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "409bdeec661b7810",
-   "jp": "[彼女|かのじょ]は[帰|かえ]る[気配|けはい]がない。",
-   "en": "She shows no sign of going home.",
-   "target": "気配",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "605fc65289121a38",
-   "jp": "[子供|こども]が[大|おお]きな[声|こえ]で[泣|な]いている。",
-   "en": "A child is crying loudly.",
-   "target": "泣く",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "262bc0bb96d57105",
-   "jp": "[急|きゅう]に[彼女|かのじょ]の[声|こえ]が[聞|き]こえなくなった。",
-   "en": "Suddenly I couldn't hear her voice anymore.",
-   "target": "急",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "051bc985d368b5cd",
-   "jp": "あの[言葉|ことば]は[嘘|うそ]だったのか。",
-   "en": "Were those words a lie?",
-   "target": "言葉",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "fe4debca2d1e38a7",
-   "jp": "[窓|まど]の[横|よこ]の[席|せき]が[好|す]きです。",
-   "en": "I like the seat next to the window.",
-   "target": "席",
-   "tier": "new",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "f4f4bdbf4083aa92",
-   "jp": "[記憶|きおく]が[少|すこ]しずつ[無|な]くなっていく。",
-   "en": "My memories are slowly disappearing.",
-   "target": "無くなる",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "3be064153592ba67",
-   "jp": "[彼女|かのじょ]は[急|きゅう]に[席|せき]を[立|た]った。",
-   "en": "She suddenly got up from her seat.",
-   "target": "席",
-   "tier": "new",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "0162f8170dad40e8",
-   "jp": "[王|おう]は[貴族|きぞく]を[集|あつ]めた。",
-   "en": "The king gathered the nobles.",
-   "target": "貴族",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "80fbf0179a415b8b",
-   "jp": "[昨日|きのう]より[元気|げんき]になりました。",
-   "en": "I feel better than yesterday.",
-   "target": "昨日",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "0949d4e4e8e973f9",
-   "jp": "[母|はは]に[花|はな]を[渡|わた]したら、[喜|よろこ]んだ。",
-   "en": "When I gave my mother flowers, she was happy.",
-   "target": "渡す",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "62e08d554f1fa29c",
-   "jp": "あの[男|おとこ]の[名前|なまえ]を[知|し]っていますか。",
-   "en": "Do you know that man's name?",
-   "target": "男",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "2eb49dcf3c3b6676",
-   "jp": "[先生|せんせい]の[協力|きょうりょく]を[得|え]て、[成功|せいこう]した。",
-   "en": "With the teacher's help, I succeeded.",
-   "target": "得る",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "23b1b4905368345d",
-   "jp": "[町|まち]の[人|ひと]たちはみんな[優|やさ]しい。",
-   "en": "Everyone in town is kind.",
-   "target": "町",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "9815087d1219d771",
-   "jp": "[彼|かれ]は[特|とく]に[何|なに]も[言|い]わなかった。",
-   "en": "He didn't say anything in particular.",
-   "target": "特に",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "222710537a6b6e69",
-   "jp": "[噂|うわさ]の[店|みせ]に[行|い]ってみたい。",
-   "en": "I want to try the shop everyone is talking about.",
-   "target": "噂",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "a0da12d5e962ca77",
-   "jp": "[静|しず]かな[声|こえ]で[名前|なまえ]を[呼|よ]ばれた。",
-   "en": "Someone called my name in a quiet voice.",
-   "target": "静か",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "a7f7e7d0b7b369f5",
-   "jp": "[学校|がっこう]で[友達|ともだち]を[作|つく]りたい。",
-   "en": "I want to make friends at school.",
-   "target": "作る",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "b3b96ed3ef358559",
-   "jp": "[彼|かれ]は[先生|せんせい]に[説明|せつめい]を[求|もと]めた。",
-   "en": "He asked the teacher for an explanation.",
-   "target": "求める",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "6c08c2f5661d26d6",
-   "jp": "[最近|さいきん]、[町|まち]に[大|おお]きな[変化|へんか]があった。",
-   "en": "Recently, the town went through a big change.",
-   "target": "変化",
-   "tier": "new",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "ccd18e69d5f2044f",
-   "jp": "[一番|いちばん][甘|あま]い[物|もの]を[選|えら]んだ。",
-   "en": "I chose the sweetest one.",
-   "target": "選ぶ",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "cf546b6ebb52d965",
-   "jp": "[話|はなし]は[始|はじ]めから[全部|ぜんぶ][聞|き]いた。",
-   "en": "I heard the whole story from the beginning.",
-   "target": "始め",
-   "tier": "new",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "9ba98be969020537",
-   "jp": "[甘|あま]い[匂|にお]いに[思|おも]わず[振|ふ]り[返|かえ]った。",
-   "en": "A sweet smell made me turn around without thinking.",
-   "target": "思わず",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "c05370b588949d8b",
-   "jp": "[彼女|かのじょ]は[余裕|よゆう]の[笑顔|えがお]を[見|み]せた。",
-   "en": "She gave a relaxed, confident smile.",
-   "target": "余裕",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "a1fc4ffdc63bc551",
-   "jp": "そんなに[怒|おこ]らないでください。",
-   "en": "Please don't get so angry.",
-   "target": "怒る",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "d03a262bff5c67b6",
-   "jp": "[練習|れんしゅう]で[全身|ぜんしん]が[疲|つか]れました。",
-   "en": "My whole body got tired from practice.",
-   "target": "疲れる",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "0527b51ad416cffb",
-   "jp": "[先生|せんせい]の[説明|せつめい]は[少|すこ]し[難|むずか]しかった。",
-   "en": "The teacher's explanation was a little difficult.",
-   "target": "難しい",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "26879ce4e2ad9e23",
-   "jp": "[人生|じんせい]について[語|かた]るのはまだ[早|はや]い。",
-   "en": "It's still too early to talk about life.",
-   "target": "語る",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "58670fc5082abf80",
-   "jp": "[判断|はんだん]する[前|まえ]に、もっと[情報|じょうほう]が[欲|ほ]しい。",
-   "en": "I want more information before I make a decision.",
-   "target": "判断",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "0245479931fadd0e",
-   "jp": "[過去|かこ]の[事|こと]は[忘|わす]れましょう。",
-   "en": "Let's forget about the past.",
-   "target": "過去",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "eafe46998f34fdf8",
-   "jp": "この[店|みせ]は[昔|むかし]からここにある。",
-   "en": "This shop has been here for a long time.",
-   "target": "店",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "3111df601f28ebf7",
-   "jp": "[家|いえ]の[中|なか]に[母|はは]の[怒|おこ]った[声|こえ]が[響|ひび]いた。",
-   "en": "My mother's angry voice echoed through the house.",
-   "target": "響く",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "3a287b48802499e0",
-   "jp": "[詳|くわ]しい[内容|ないよう]は[明日|あした][説明|せつめい][致|いた]します。",
-   "en": "I will explain the details tomorrow.",
-   "target": "致す",
-   "tier": "new",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "54b9c9de9651dc53",
-   "jp": "[母|はは]の[料理|りょうり]の[匂|にお]いがしてきた。",
-   "en": "I started to smell my mother's cooking.",
-   "target": "匂い",
-   "tier": "new",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "2f70307d9c3afacb",
-   "jp": "[彼|かれ]は[本|ほん]を[開|ひら]いて[読|よ]み[始|はじ]めた。",
-   "en": "He opened the book and started reading.",
-   "target": "開く",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "c006a8421f11b7b6",
-   "jp": "[友達|ともだち]が[帰|かえ]って、[少|すこ]し[寂|さび]しい。",
-   "en": "My friend went home, and I'm a little lonely.",
-   "target": "寂しい",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "f0e53f0afe012b41",
-   "jp": "[彼|かれ]が[来|こ]ない[理由|りゆう]を[知|し]っていますか。",
-   "en": "Do you know why he isn't coming?",
-   "target": "理由",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "3b3df6ab7fbd9bd5",
-   "jp": "[厳|きび]しい[練習|れんしゅう]に[耐|た]えて、やっと[成功|せいこう]した。",
-   "en": "I got through the hard training and finally succeeded.",
-   "target": "耐える",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "85206a5f5a02ab3f",
-   "jp": "お[金|かね]がないから、[何|なに]も[買|か]えない。",
-   "en": "I have no money, so I can't buy anything.",
-   "target": "買う",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "3c4b7d3b6f6e9c4f",
-   "jp": "この[仕事|しごと]は[女性|じょせい]が[多|おお]い。",
-   "en": "There are a lot of women in this job.",
-   "target": "女性",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "47ef4e4011f4e665",
-   "jp": "[昨夜|ゆうべ]は[全|まった]く[眠|ねむ]れなかった。",
-   "en": "I couldn't sleep at all last night.",
-   "target": "全く",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "170f4dfc7ae82dff",
-   "jp": "[助|たす]けてくれた[人|ひと]に[感謝|かんしゃ]したい。",
-   "en": "I want to thank the person who helped me.",
-   "target": "感謝",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "0a7095eeddb78872",
-   "jp": "[遅|おそ]い[時間|じかん]に[食事|しょくじ]をするのは[体|からだ]に[悪|わる]い。",
-   "en": "Eating late at night is bad for your health.",
-   "target": "遅い",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "8eba3c2ba52dfb54",
-   "jp": "[一度|いちど][決|き]めたら、[最後|さいご]まで[頑張|がんば]る。",
-   "en": "Once I decide something, I keep at it to the end.",
-   "target": "一度",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "c9012d27ac5cb44d",
-   "jp": "[仕事|しごと]を[抜|ぬ]けて[友達|ともだち]に[会|あ]いに[行|い]った。",
-   "en": "I slipped out of work to go see a friend.",
-   "target": "抜ける",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "920eca75aee1541f",
-   "jp": "[母|はは]は[強|つよ]い[女性|じょせい]です。",
-   "en": "My mother is a strong woman.",
-   "target": "女性",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "0c78b5084260cf68",
-   "jp": "いつか[世界|せかい]を[回|まわ]ってみたい。",
-   "en": "Someday I want to travel around the world.",
-   "target": "回る",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "93d233494118ec5f",
-   "jp": "[敵|てき]と[戦|たたか]うために[武器|ぶき]を[持|も]った。",
-   "en": "I took up a weapon to fight the enemy.",
-   "target": "戦う",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "422a060e5ed301c1",
-   "jp": "[子供|こども]を[生|う]むのは[大変|たいへん]なことだ。",
-   "en": "Giving birth to a child is a hard thing.",
-   "target": "生む",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "39d73e0e1b9bf2a9",
-   "jp": "[私|わたし]は[彼|かれ]の[存在|そんざい]を[初|はじ]めて[知|し]った。",
-   "en": "I learned of his existence for the first time.",
-   "target": "存在",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "39d94188ef630b89",
-   "jp": "[近|ちか]い[未来|みらい]、[世界|せかい]は[変|か]わるだろう。",
-   "en": "In the near future, the world will probably change.",
-   "target": "近い",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "b9ecdc27e6ff5dac",
-   "jp": "[喜|よろこ]ぶのはまだ[早|はや]い。",
-   "en": "It's still too early to celebrate.",
-   "target": "喜ぶ",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "7299246b78b34c55",
-   "jp": "[私|わたし]は[甘|あま]い[物|もの]に[弱|よわ]い。",
-   "en": "I have a weakness for sweet things.",
-   "target": "弱い",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "eafd847eb5b98dd5",
-   "jp": "[今|いま]を[楽|たの]しんで[生|い]きよう。",
-   "en": "Let's live enjoying the present.",
-   "target": "生きる",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "d312f693c6291a85",
-   "jp": "[彼|かれ]は[服|ふく]には[全|まった]く[構|かま]わない。",
-   "en": "He doesn't care at all about his clothes.",
-   "target": "構う",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "d0b827a3394ac0b3",
-   "jp": "[急|いそ]いで[判断|はんだん]するのは[危|あぶ]ない。",
-   "en": "Making a judgment in a hurry is dangerous.",
-   "target": "判断",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "5672d17d0a2e48df",
-   "jp": "[彼|かれ]はいつも[周囲|しゅうい]に[優|やさ]しい。",
-   "en": "He is always kind to the people around him.",
-   "target": "周囲",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "441e0abbf9f44126",
-   "jp": "[未来|みらい]に[向|む]かって[進|すす]もう。",
-   "en": "Let's move forward toward the future.",
-   "target": "向かう",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "df7670073fa33c19",
-   "jp": "まだ[朝|あさ]なのに[空|そら]が[暗|くら]い。",
-   "en": "It's still morning, but the sky is dark.",
-   "target": "暗い",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "ab01cea7d91d5233",
-   "jp": "それは[時間|じかん]の[問題|もんだい]だ。",
-   "en": "That's only a matter of time.",
-   "target": "問題",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "e0b12a2ec756fc02",
-   "jp": "[一度|いちど][決|き]めたことは[最後|さいご]まで[続|つづ]けよう。",
-   "en": "Once you've decided on something, keep at it to the end.",
-   "target": "一度",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "dae92f0dabd65e61",
-   "jp": "[夜|よる]の[海|うみ]に[風|かぜ]の[音|おと]が[響|ひび]いている。",
-   "en": "The sound of the wind is echoing over the sea at night.",
-   "target": "響く",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "3e2551de422cade9",
-   "jp": "[嘘|うそ]をつく[人|ひと]は[嫌|きら]いだ。",
-   "en": "I dislike people who tell lies.",
-   "target": "嘘",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "3b90fb30c22a947b",
-   "jp": "あの[人|ひと]は[誰|だれ]ですか。",
-   "en": "Who is that person?",
-   "target": "誰",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "eca7398e9aa98465",
-   "jp": "[来月|らいげつ]の[予定|よてい]はもう[決|き]まりましたか。",
-   "en": "Have you already decided your plans for next month?",
-   "target": "予定",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "4a9c397522e102c8",
-   "jp": "[練習|れんしゅう]の[後|あと]は、とても[疲|つか]れる。",
-   "en": "I get really tired after practice.",
-   "target": "後",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "fbb792ad517855fd",
-   "jp": "[人生|じんせい]について[先輩|せんぱい]に[相談|そうだん]した。",
-   "en": "I talked to my senior about life.",
-   "target": "人生",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "0f4f27897724a22e",
-   "jp": "この[練習|れんしゅう]は[無駄|むだ]じゃない。",
-   "en": "This practice isn't a waste.",
-   "target": "無駄",
-   "tier": "new",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "a7110f0b27fbd32f",
-   "jp": "[毎日|まいにち]、[仕事|しごと]を[探|さが]しています。",
-   "en": "I'm looking for a job every day.",
-   "target": "探す",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "231fd060f9d41087",
-   "jp": "[朝|あさ][六時|ろくじ]に[起|お]きました。",
-   "en": "I got up at six in the morning.",
-   "target": "六",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "2dc3169cf73e695e",
-   "jp": "[後|うし]ろの[席|せき]に[座|すわ]りましょう。",
-   "en": "Let's sit in the back seats.",
-   "target": "後ろ",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "0a529de902d98a9c",
-   "jp": "これはいい[経験|けいけん]になった。",
-   "en": "This turned out to be a good experience.",
-   "target": "経験",
-   "tier": "new",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "dbd73a437d24bd56",
-   "jp": "[店|みせ]の[光|ひかり]はまだついていますか。",
-   "en": "Are the shop's lights still on?",
-   "target": "つく",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "77e4994742501844",
-   "jp": "[凄|すご]い、[全部|ぜんぶ][自分|じぶん]で[作|つく]ったんですか。",
-   "en": "Amazing, did you make all of it yourself?",
-   "target": "凄い",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "d6636dac70cebfc8",
-   "jp": "[風|かぜ]が[弱|よわ]くなった。",
-   "en": "The wind got weaker.",
-   "target": "弱い",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "a8e678b2b6a02e5d",
-   "jp": "この[魔法|まほう]で[世界|せかい]を[救|すく]う。",
-   "en": "I'll save the world with this magic.",
-   "target": "世界",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "e9f8a936b25cc3c8",
-   "jp": "[他|ほか]の[本|ほん]を[読|よ]んでもいいですか。",
-   "en": "May I read a different book?",
-   "target": "他",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "b52ec17a6c689d24",
-   "jp": "それが[日本|にほん]に[来|き]た[理由|りゆう]です。",
-   "en": "That's the reason I came to Japan.",
-   "target": "理由",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "4de5ee53ec595459",
-   "jp": "この[花|はな]の[名|な]を[教|おし]えてください。",
-   "en": "Please tell me the name of this flower.",
-   "target": "名",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "176a33e86d0f0be1",
-   "jp": "やっと[先輩|せんぱい]が[私|わたし]を[認|みと]めてくれた。",
-   "en": "My senior finally recognized me.",
-   "target": "認める",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "7f481e1b71ff4c5c",
-   "jp": "[彼|かれ]の[手|て]が[私|わたし]の[肩|かた]に[触|ふ]れた。",
-   "en": "His hand touched my shoulder.",
-   "target": "触れる",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "2e0fa1c7a69157db",
-   "jp": "この[学校|がっこう]の[先生|せんせい]はみんな[厳|きび]しい。",
-   "en": "All the teachers at this school are strict.",
-   "target": "厳しい",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "d968b898b3cb2173",
-   "jp": "[海|うみ]が[見|み]える[町|まち]で[暮|く]らしたい。",
-   "en": "I want to live in a town where you can see the sea.",
-   "target": "暮らす",
-   "tier": "new",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "305a2e919b83ed61",
-   "jp": "[先生|せんせい]に[生徒|せいと]の[様子|ようす]を[聞|き]いた。",
-   "en": "I asked the teacher how the student was doing.",
-   "target": "様子",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "52c9b621d4762449",
-   "jp": "この[部屋|へや]は[自由|じゆう]に[使|つか]っていいですよ。",
-   "en": "You can use this room however you like.",
-   "target": "使う",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "01948e4a1c6a1fc9",
-   "jp": "[来年|らいねん]、[必|かなら]ずまた[来|き]ます。",
-   "en": "I will definitely come again next year.",
-   "target": "必ず",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "81820f8f8d21863c",
-   "jp": "[彼|かれ]は[失敗|しっぱい]を[認|みと]めて[謝|あやま]った。",
-   "en": "He admitted his mistake and apologized.",
-   "target": "失敗",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "460e42e511efcc23",
-   "jp": "[海|うみ]の[匂|にお]いが[大好|だいす]きです。",
-   "en": "I love the smell of the sea.",
-   "target": "匂い",
-   "tier": "new",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "d0b646dfd2ca8e40",
-   "jp": "[次|つぎ]の[移動|いどう]は[夜|よる]に[行|おこな]う。",
-   "en": "The next move will be carried out at night.",
-   "target": "行う",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "f155cdc8d237ea04",
-   "jp": "[事実|じじつ]を[認|みと]めたくない。",
-   "en": "I don't want to accept the truth.",
-   "target": "事実",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "ec70dfd8f44973b6",
-   "jp": "[正|ただ]しい[方法|ほうほう]を[教|おし]えてください。",
-   "en": "Please teach me the correct way.",
-   "target": "正しい",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "4fd772fb96edc1c2",
-   "jp": "[彼|かれ]は[人|ひと]の[前|まえ]で[話|はな]すことに[慣|な]れている。",
-   "en": "He is used to speaking in front of people.",
-   "target": "慣れる",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "5ac50964b8a405eb",
-   "jp": "[家|いえ]にもう[食|た]べる[物|もの]が[無|な]くなった。",
-   "en": "There's no food left in the house.",
-   "target": "無くなる",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "098f1aa6582174f8",
-   "jp": "[森|もり]に[向|む]かう[道|みち]は[暗|くら]い。",
-   "en": "The road heading to the forest is dark.",
-   "target": "向かう",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "b8e413d77e389925",
-   "jp": "[去年|きょねん]の[約束|やくそく]を[覚|おぼ]えていますか。",
-   "en": "Do you remember the promise from last year?",
-   "target": "去年",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "5035d4b9e1309049",
-   "jp": "この[花|はな]を[彼女|かのじょ]にあげたい。",
-   "en": "I want to give these flowers to her.",
-   "target": "あげる",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "9a1abec17ae9ff30",
-   "jp": "[最近|さいきん]、[雰囲気|ふんいき]が[変|か]わったね。",
-   "en": "You've seemed different lately.",
-   "target": "最近",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "de8877a349626aa6",
-   "jp": "[武器|ぶき]を[振|ふ]って[敵|てき]を[倒|たお]した。",
-   "en": "I swung my weapon and took down the enemy.",
-   "target": "振る",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "33aaaa5bb251210c",
-   "jp": "みんなが[驚|おどろ]いた[顔|かお]で[私|わたし]を[見|み]た。",
-   "en": "Everyone looked at me with surprised faces.",
-   "target": "驚く",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "d6a740a549284e66",
-   "jp": "[彼|かれ]は[必死|ひっし]に[仕事|しごと]を[探|さが]している。",
-   "en": "He is desperately looking for a job.",
-   "target": "探す",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "85c6fc7b4e4d8c33",
-   "jp": "ふと[母|はは]の[声|こえ]が[聞|き]こえた[気|き]がした。",
-   "en": "For a moment, I thought I heard my mother's voice.",
-   "target": "ふと",
-   "tier": "new",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "1fa2c94f4111a642",
-   "jp": "[失敗|しっぱい]から[得|え]る[物|もの]も[多|おお]い。",
-   "en": "There is a lot to gain from failure, too.",
-   "target": "得る",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "b6cfb608d5ab8758",
-   "jp": "[彼女|かのじょ]の[目|め]に[涙|なみだ]が[浮|う]かんだ。",
-   "en": "Tears welled up in her eyes.",
-   "target": "涙",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "33587635e300752a",
-   "jp": "[母|はは][自身|じしん]もその[噂|うわさ]を[信|しん]じていた。",
-   "en": "My mother herself believed that rumor too.",
-   "target": "自身",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "480bc7793a6b585c",
-   "jp": "[後|あと]のことは[兄|あに]に[任|まか]せて[帰|かえ]った。",
-   "en": "I left the rest to my older brother and went home.",
-   "target": "任せる",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "023322ae5db695d1",
-   "jp": "[母|はは]に[送|おく]った[花|はな]は[無事|ぶじ]に[届|とど]きましたか。",
-   "en": "Did the flowers I sent to my mother arrive safely?",
-   "target": "届く",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "d2d0641c88e07bbc",
-   "jp": "[優|やさ]しい[態度|たいど]で[相手|あいて]の[話|はなし]を[聞|き]いた。",
-   "en": "I listened to the other person kindly.",
-   "target": "優しい",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "f7eed057d4220664",
-   "jp": "[協力|きょうりょく]してくれて、ありがとうございます。",
-   "en": "Thank you for your cooperation.",
-   "target": "協力",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "11b472d0e527e8f0",
-   "jp": "[先生|せんせい]は[正|ただ]しい[答|こた]えを[示|しめ]した。",
-   "en": "The teacher showed the correct answer.",
-   "target": "示す",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "3e1b70929d40748c",
-   "jp": "[一瞬|いっしゅん]、[彼|かれ]の[表情|ひょうじょう]が[変|か]わった。",
-   "en": "For a moment, his expression changed.",
-   "target": "一瞬",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "21edea28e4ec77cb",
-   "jp": "[今夜|こんや]、[先生|せんせい]にご[報告|ほうこく][致|いた]します。",
-   "en": "I will report to the teacher tonight.",
-   "target": "致す",
-   "tier": "new",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "c29632d8a3297952",
-   "jp": "[彼女|かのじょ]の[返事|へんじ]に[少|すこ]し[期待|きたい]している。",
-   "en": "I'm a little hopeful about her reply.",
-   "target": "期待",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "3f2c99604241aec2",
-   "jp": "[彼|かれ]は[息|いき]を[止|と]めて[待|ま]った。",
-   "en": "He held his breath and waited.",
-   "target": "止める",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "c6a0b4170358bead",
-   "jp": "[無理|むり]な[約束|やくそく]はしないでね。",
-   "en": "Don't make promises you can't keep, okay?",
-   "target": "無理",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "fe6ea61692206be6",
-   "jp": "[父|ちち]の[肩|かた]にそっと[手|て]を[置|お]いた。",
-   "en": "I gently put my hand on my father's shoulder.",
-   "target": "肩",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "40815eaf13d94400",
-   "jp": "[来年|らいねん]の[春|はる]に[結婚|けっこん]します。",
-   "en": "I'm getting married next spring.",
-   "target": "来年",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "c1e0fca5e406b395",
-   "jp": "[甘|あま]い[物|もの]を[我慢|がまん]するのは[難|むずか]しい。",
-   "en": "It's hard to hold back from eating sweets.",
-   "target": "我慢",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "77b2ae1053916d8b",
-   "jp": "[壁|かべ]に[白|しろ]い[傷|きず]が[付|つ]いている。",
-   "en": "There's a white scratch on the wall.",
-   "target": "付く",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "fb486c4f20627c1a",
-   "jp": "[今度|こんど]、[彼女|かのじょ]を[店|みせ]に[連|つ]れて[来|き]てください。",
-   "en": "Next time, please bring her along to the shop.",
-   "target": "連れる",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "1a4a45bcec169888",
-   "jp": "[少女|しょうじょ]は[恥|は]ずかしそうに[頷|うなず]いた。",
-   "en": "The girl nodded shyly.",
-   "target": "頷く",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "1865bb0fbd794f93",
-   "jp": "[先生|せんせい]に[返事|へんじ]を[書|か]きました。",
-   "en": "I wrote a reply to my teacher.",
-   "target": "返事",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "e0e61ed215a1a475",
-   "jp": "[仕事|しごと]の[経験|けいけん]が[少|すく]ないので[不安|ふあん]です。",
-   "en": "I'm worried because I have little work experience.",
-   "target": "経験",
-   "tier": "new",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "7adc76d954794ee7",
-   "jp": "[母|はは]は[私|わたし]の[頬|ほお]にそっと[触|ふ]れた。",
-   "en": "My mother gently touched my cheek.",
-   "target": "頬",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "da573ee98d923287",
-   "jp": "[嘘|うそ]をつくのは[悪|わる]いことだ。",
-   "en": "Telling lies is a bad thing.",
-   "target": "悪い",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "32a38882e3f1d3cf",
-   "jp": "[失敗|しっぱい]するのが[怖|こわ]くて、[何|なに]も[言|い]えなかった。",
-   "en": "I was so afraid of failing that I couldn't say anything.",
-   "target": "怖い",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "56965ce938a1e6c7",
-   "jp": "[彼|かれ]の[言葉|ことば]が[心|こころ]に[深|ふか]く[残|のこ]った。",
-   "en": "His words stayed deep in my heart.",
-   "target": "深い",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "5c3a2ee58ea619a0",
-   "jp": "[村|むら]の[周|まわ]りには[森|もり]が[広|ひろ]がっている。",
-   "en": "A forest spreads out around the village.",
-   "target": "周り",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "eb74d51a22eab3d4",
-   "jp": "[優|やさ]しくしてくれて、ありがとうございます。",
-   "en": "Thank you for being so kind to me.",
-   "target": "優しい",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "3a4f84fe4db29878",
-   "jp": "[連中|れんちゅう]は[金|かね]を[奪|うば]って[逃|に]げた。",
-   "en": "That bunch stole the money and ran off.",
-   "target": "連中",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "c953bdf2c948a1ea",
-   "jp": "[運|はこ]ぶのは[僕|ぼく]に[任|まか]せてください。",
-   "en": "Leave the carrying to me.",
-   "target": "任せる",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "3e4ae7bbf608d131",
-   "jp": "[貴族|きぞく]の[少女|しょうじょ]は[綺麗|きれい]な[服|ふく]を[着|き]ていた。",
-   "en": "The noble girl was wearing beautiful clothes.",
-   "target": "貴族",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "998d71dc99d01d50",
-   "jp": "[誰|だれ]が[行|い]くか、みんなで[決|き]めた。",
-   "en": "We all decided together who would go.",
-   "target": "決める",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "09e06b814ac811ae",
-   "jp": "[毎月|まいつき]の[報告|ほうこく]は[私|わたし]が[行|おこな]います。",
-   "en": "I will do the monthly report.",
-   "target": "行う",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "d02752e4a8d4cc7c",
-   "jp": "[彼女|かのじょ]は[驚|おどろ]いて[口|くち]を[両手|りょうて]で[隠|かく]した。",
-   "en": "She was surprised and covered her mouth with both hands.",
-   "target": "口",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "c7529173051bd075",
-   "jp": "[負|ま]けても[構|かま]わないから、[最後|さいご]まで[戦|たたか]おう。",
-   "en": "It doesn't matter if we lose, so let's fight to the end.",
-   "target": "構う",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "7c625ddea34383a2",
-   "jp": "[場|ば]を[変|か]えて、もう[一度|いちど][話|はな]そう。",
-   "en": "Let's change the setting and talk once more.",
-   "target": "場",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "d632c6c427b14dad",
-   "jp": "[時間|じかん]が[足|た]りなくて、[料理|りょうり]を[諦|あきら]めた。",
-   "en": "I didn't have enough time, so I gave up on cooking.",
-   "target": "諦める",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "fcd3377950e9b47e",
-   "jp": "ちょっとこの[本|ほん]を[持|も]っていてください。",
-   "en": "Please hold this book for a moment.",
-   "target": "持つ",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "dda720072722667d",
-   "jp": "[家族|かぞく]が[落|お]ち[着|つ]いたら、[私|わたし]も[寝|ね]ます。",
-   "en": "Once my family settles down, I'll go to bed too.",
-   "target": "落ち着く",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "19f745bf24a31889",
-   "jp": "[先生|せんせい]に[教|おし]えてもらった[事|こと]は[忘|わす]れない。",
-   "en": "I won't forget the things my teacher taught me.",
-   "target": "事",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "7263b542e4044145",
-   "jp": "[悪|わる]い[夢|ゆめ]を[見|み]て、[泣|な]きながら[起|お]きた。",
-   "en": "I had a bad dream and woke up crying.",
-   "target": "悪い",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "fd0f29e33d5d32be",
-   "jp": "[私|わたし]の[席|せき]はもう[決|き]まっていますか。",
-   "en": "Has my seat already been decided?",
-   "target": "決まる",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "f584270f0f557e3b",
-   "jp": "[体|からだ]はもう[完全|かんぜん]に[元気|げんき]になった。",
-   "en": "My body has fully recovered now.",
-   "target": "完全",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "18e7d796b61bbaf7",
-   "jp": "[海|うみ]で[子供|こども]を[助|たす]けた[男性|だんせい]は[誰|だれ]ですか。",
-   "en": "Who is the man who saved the child at the sea?",
-   "target": "助ける",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "4d073bd1168fe542",
-   "jp": "[練習|れんしゅう]を[続|つづ]けて、[体|からだ]に[変化|へんか]を[感|かん]じた。",
-   "en": "After keeping up my training, I felt a change in my body.",
-   "target": "変化",
-   "tier": "new",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "585420a2689d5e24",
-   "jp": "[空|そら]に[妙|みょう]な[形|かたち]の[光|ひかり]が[見|み]えた。",
-   "en": "I saw a strangely shaped light in the sky.",
-   "target": "形",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "46c98e468f4f2a3e",
-   "jp": "[兄|あに]は[怒|いか]りに[耐|た]えて[黙|だま]っていた。",
-   "en": "My older brother held back his anger and stayed silent.",
-   "target": "耐える",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "edfe00278cc03f19",
-   "jp": "[今夜|こんや]までに[仕事|しごと]を[終|お]えたい。",
-   "en": "I want to finish my work by tonight.",
-   "target": "今夜",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "bb90f6069892e822",
-   "jp": "[相談|そうだん]に[乗|の]ってくれて、ありがとうございます。",
-   "en": "Thank you for listening and giving me advice.",
-   "target": "相談",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "e9e893bb4ab010fb",
-   "jp": "[昔|むかし]から[彼|かれ]のことをよく[知|し]っている。",
-   "en": "I've known him well for a long time.",
-   "target": "昔",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "905b5ebc387de11d",
-   "jp": "[簡単|かんたん]そうだけど、[実|じつ]は[難|むずか]しい。",
-   "en": "It looks easy, but it's actually hard.",
-   "target": "簡単",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "e4fc4911266bebad",
-   "jp": "[料理|りょうり]の[味|あじ]を[見|み]てください。",
-   "en": "Please taste the food to check the flavor.",
-   "target": "味",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "f5f2a719b38fa98a",
-   "jp": "[彼|かれ]は[事実|じじつ]を[否定|ひてい]できなかった。",
-   "en": "He couldn't deny the facts.",
-   "target": "否定",
-   "tier": "new",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "c699300e562db3f4",
-   "jp": "[昨日|きのう]の[約束|やくそく]、[忘|わす]れていませんか。",
-   "en": "You haven't forgotten yesterday's promise, have you?",
-   "target": "昨日",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "fd0ef20b220643ea",
-   "jp": "[壁|かべ]に[手|て]の[形|かたち]が[残|のこ]っていた。",
-   "en": "The shape of a hand was left on the wall.",
-   "target": "形",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "07c4a74173a9651d",
-   "jp": "すみません、[水|みず]をもらえますか。",
-   "en": "Excuse me, could I get some water?",
-   "target": "もらう",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "a2cb67cbbfc2d51e",
-   "jp": "[全員|ぜんいん]で[一緒|いっしょ]に[行動|こうどう]しましょう。",
-   "en": "Let's all act together as a group.",
-   "target": "行動",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "c1ac7ad107b65205",
-   "jp": "みんなで[一緒|いっしょ]に[行動|こうどう]しましょう。",
-   "en": "Let's all act together.",
-   "target": "行動",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "357a59cf83a7cec8",
-   "jp": "[危|あぶ]ないから、[通|とお]りで[遊|あそ]ばないで。",
-   "en": "It's dangerous, so don't play in the street.",
-   "target": "通り",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "3239dfa4db84ebb7",
-   "jp": "[疲|つか]れた[時|とき]は[甘|あま]い[物|もの]が[食|た]べたい。",
-   "en": "When I'm tired, I want to eat something sweet.",
-   "target": "疲れる",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "163611e8a1ceb606",
-   "jp": "[子供|こども]は[正直|しょうじき]だから、[嘘|うそ]をつかない。",
-   "en": "Children are honest, so they don't tell lies.",
-   "target": "正直",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "9f92c916f0228cb4",
-   "jp": "この[問題|もんだい]の[答|こた]えを[教|おし]えてください。",
-   "en": "Please tell me the answer to this problem.",
-   "target": "答え",
-   "tier": "mid",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "3e029f4ebacd2019",
-   "jp": "[今|いま]の[勢|いきお]いで[最後|さいご]まで[頑張|がんば]ろう。",
-   "en": "Let's keep this momentum and push on to the end.",
-   "target": "勢い",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
-  {
-   "id": "8a7eea27b38aad8c",
-   "jp": "[彼|かれ]の[言葉|ことば]で[余計|よけい]に[不安|ふあん]になった。",
-   "en": "His words made me even more anxious.",
-   "target": "余計",
-   "tier": "struggle",
-   "created_at": "2026-11-29T04:10:20Z"
-  },
   {
    "id": "a468b87eb350298f",
    "jp": "[今夜|こんや]は[友達|ともだち]と[一緒|いっしょ]にご[飯|はん]を[食|た]べる。",
@@ -21385,6 +18329,3110 @@
    "target": "昔",
    "tier": "struggle",
    "created_at": "2026-12-05T04:15:47Z"
+  },
+  {
+   "id": "468f6d6cf2c2108e",
+   "jp": "[窓|まど]から[空|そら]を[眺|なが]めていた。",
+   "en": "I was gazing at the sky from the window.",
+   "target": "空",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "7755913743ad7da5",
+   "jp": "[手紙|てがみ]を[読|よ]んで、[悲|かな]しくなった。",
+   "en": "I became sad after reading the letter.",
+   "target": "悲しい",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "4ff1e15219dc518d",
+   "jp": "[彼|かれ]は[強|つよ]い[武器|ぶき]を[持|も]っている。",
+   "en": "He has a powerful weapon.",
+   "target": "持つ",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "f647814681787015",
+   "jp": "[激|はげ]しい[炎|ほのお]が[森|もり]に[広|ひろ]がった。",
+   "en": "Fierce flames spread through the forest.",
+   "target": "激しい",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "d76743414ce0a2b0",
+   "jp": "[彼女|かのじょ]は[戦闘|せんとう]に[慣|な]れていない。",
+   "en": "She isn't used to combat.",
+   "target": "戦闘",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "3c0049da52b1455f",
+   "jp": "[妹|いもうと]は[母|はは]の[横|よこ]で[眠|ねむ]っている。",
+   "en": "My little sister is sleeping beside our mother.",
+   "target": "眠る",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "b34d7aa335764f96",
+   "jp": "[母|はは]が[手紙|てがみ]を[送|おく]ってくれた。",
+   "en": "My mother sent me a letter.",
+   "target": "くれる",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "bee70d9f7e8a36eb",
+   "jp": "[彼女|かのじょ]は[優|やさ]しい[心|こころ]を[持|も]っている。",
+   "en": "She has a kind heart.",
+   "target": "持つ",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "6e77c338a41e6fe6",
+   "jp": "[長|なが]い[冬|ふゆ]がやっと[終|お]わった。",
+   "en": "The long winter finally ended.",
+   "target": "終わる",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "4458c69c55fa61e6",
+   "jp": "[彼女|かのじょ]は[探|さが]すのを[諦|あきら]めなかった。",
+   "en": "She didn't give up searching.",
+   "target": "諦める",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "9f88df11791fa77c",
+   "jp": "[隣|となり]に[座|すわ]ってもよろしいですか。",
+   "en": "May I sit next to you?",
+   "target": "よろしい",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "d91719e2b6e3426a",
+   "jp": "[質問|しつもん]があれば、どんどん[聞|き]いてください。",
+   "en": "If you have questions, feel free to keep asking.",
+   "target": "どんどん",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "08d4066a4b433804",
+   "jp": "[新|あたら]しい[本|ほん]を[友達|ともだち]に[借|か]りた。",
+   "en": "I borrowed a new book from a friend.",
+   "target": "新しい",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "c3239d66b6ca8c25",
+   "jp": "この[本|ほん]はまだいい[状態|じょうたい]です。",
+   "en": "This book is still in good condition.",
+   "target": "状態",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "0e4b7cf0fdb8c540",
+   "jp": "[父|ちち]が[作|つく]った[料理|りょうり]は[意外|いがい]に[美味|おい]しかった。",
+   "en": "The food my father made was surprisingly tasty.",
+   "target": "美味しい",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "5bb53a6da2a436e1",
+   "jp": "[後|うし]ろに[回|まわ]ってください。",
+   "en": "Please go around to the back.",
+   "target": "回る",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "0c3eff8a56020913",
+   "jp": "[彼|かれ]の[怒|いか]りは[激|はげ]しかった。",
+   "en": "His anger was intense.",
+   "target": "激しい",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "ee79ea7b4d1df38c",
+   "jp": "[自分|じぶん]で[調|しら]べて[納得|なっとく]したい。",
+   "en": "I want to look into it myself and be convinced.",
+   "target": "納得",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "55ff6c76f95c95cf",
+   "jp": "[木|き]から[赤|あか]い[花|はな]が[落|お]ちた。",
+   "en": "A red flower fell from the tree.",
+   "target": "落ちる",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "6c9359ecc063cc88",
+   "jp": "この[地|ち]の[冬|ふゆ]はとても[長|なが]い。",
+   "en": "Winters in this place are very long.",
+   "target": "地",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "ee66ab03e4cdb79a",
+   "jp": "その[格好|かっこう]で[寝|ね]るんですか。",
+   "en": "Are you going to sleep dressed like that?",
+   "target": "格好",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "d978c7afd8c73312",
+   "jp": "[去年|きょねん]の[夏|なつ]は[友達|ともだち]と[山|やま]へ[行|い]った。",
+   "en": "Last summer I went to the mountains with friends.",
+   "target": "夏",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "f6ae4000183deeac",
+   "jp": "[母|はは]は[私|わたし]の[手|て]を[撫|な]でて「[大丈夫|だいじょうぶ]」と[言|い]った。",
+   "en": "My mother stroked my hand and said, \"It's okay.\"",
+   "target": "撫でる",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "30cabf85869e9331",
+   "jp": "[明日|あした]の[料理|りょうり]、[期待|きたい]していますよ。",
+   "en": "I'm looking forward to tomorrow's cooking.",
+   "target": "期待",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "02b4b04db994337a",
+   "jp": "この[床|ゆか]は[重|おも]い[物|もの]に[耐|た]えられますか。",
+   "en": "Can this floor hold up heavy things?",
+   "target": "耐える",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "141035e353243d1a",
+   "jp": "[彼|かれ]は[家族|かぞく]のために[自分|じぶん]の[武器|ぶき]を[売|う]った。",
+   "en": "He sold his own weapon for his family's sake.",
+   "target": "売る",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "7075f28bcb27222b",
+   "jp": "[昨日|きのう]、あの[店|みせ]で[先生|せんせい]に[会|あ]いました。",
+   "en": "Yesterday I ran into my teacher at that shop.",
+   "target": "店",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "6dd7260f668d2202",
+   "jp": "[手紙|てがみ]の[返事|へんじ]はまだ[来|こ]ない。",
+   "en": "The reply to my letter still hasn't come.",
+   "target": "手紙",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "7a8f77fc3ae5c0f7",
+   "jp": "この[作戦|さくせん]は[効果|こうか]があると[思|おも]う。",
+   "en": "I think this plan will be effective.",
+   "target": "効果",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "bc7484ae6774a163",
+   "jp": "[誰|だれ]かに[押|お]されて、[床|ゆか]に[倒|たお]れた。",
+   "en": "Someone pushed me and I fell to the floor.",
+   "target": "押す",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "576a9150f79241db",
+   "jp": "[炎|ほのお]の[色|いろ]がとても[綺麗|きれい]だ。",
+   "en": "The color of the flames is really beautiful.",
+   "target": "炎",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "10e829efbcda9949",
+   "jp": "[私|わたし]は[特|とく]に[夜|よる]の[海|うみ]が[好|す]きです。",
+   "en": "I especially like the sea at night.",
+   "target": "特に",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "5da27e19f7dc0874",
+   "jp": "[借|か]りた[服|ふく]を[母|はは]の[部屋|へや]に[戻|もど]した。",
+   "en": "I put the clothes I borrowed back in my mother's room.",
+   "target": "戻す",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "60095441b87fbc70",
+   "jp": "[妹|いもうと]は[嬉|うれ]しくて[思|おも]わず[叫|さけ]んだ。",
+   "en": "My little sister was so happy she shouted without thinking.",
+   "target": "叫ぶ",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "ffcceb58137419fa",
+   "jp": "あの[人物|じんぶつ]は[危険|きけん]だ。",
+   "en": "That person is dangerous.",
+   "target": "人物",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "cf5d2b6ea57beb3d",
+   "jp": "[窓|まど]を[開|ひら]いて[外|そと]を[眺|なが]めた。",
+   "en": "I opened the window and gazed outside.",
+   "target": "開く",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "2ff5c5b91ba6d6f6",
+   "jp": "[彼|かれ]に[酷|ひど]い[嘘|うそ]をつかれた。",
+   "en": "He told me a terrible lie.",
+   "target": "酷い",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "b62876f6ff4aac69",
+   "jp": "[彼|かれ]は[村|むら]で[一番|いちばん][強|つよ]い[者|もの]だ。",
+   "en": "He is the strongest person in the village.",
+   "target": "者",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "58fa2e96403d22ef",
+   "jp": "[王子|おうじ]は[窓|まど]から[海|うみ]を[眺|なが]めていた。",
+   "en": "The prince was gazing at the sea from the window.",
+   "target": "王子",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "685654ce99203fc8",
+   "jp": "[妹|いもうと]は[特|とく]に[赤|あか]い[花|はな]が[好|す]きだ。",
+   "en": "My younger sister especially likes red flowers.",
+   "target": "特に",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "d679018ac26806fd",
+   "jp": "[彼|かれ]は[周囲|しゅうい]の[反応|はんのう]を[無視|むし]した。",
+   "en": "He ignored the reactions of the people around him.",
+   "target": "周囲",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "15ea8998b519d342",
+   "jp": "[手紙|てがみ]を[本|ほん]の[間|あいだ]に[戻|もど]した。",
+   "en": "I put the letter back between the pages of the book.",
+   "target": "戻す",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "77c3fd1ba2a9bdc7",
+   "jp": "[正直|しょうじき]に[謝|あやま]ったら、[姉|あね]は[許|ゆる]してくれた。",
+   "en": "When I honestly apologized, my older sister forgave me.",
+   "target": "許す",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "6cb152983376a084",
+   "jp": "[森|もり]を[抜|ぬ]けると、[海|うみ]が[見|み]えた。",
+   "en": "When we came out of the forest, we could see the sea.",
+   "target": "抜ける",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "e188204ca0cb125c",
+   "jp": "[彼|かれ]は[友達|ともだち]を[利用|りよう]しただけだった。",
+   "en": "He was just using his friends.",
+   "target": "利用",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "8a9dfd4f9765f8d9",
+   "jp": "[彼|かれ]は[王|おう]に[敵|てき]の[動|うご]きを[告|つ]げた。",
+   "en": "He told the king about the enemy's movements.",
+   "target": "告げる",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "cadbf0426c6ca101",
+   "jp": "こんな[状況|じょうきょう]で[笑|わら]うのは[無理|むり]だ。",
+   "en": "There's no way I can laugh in a situation like this.",
+   "target": "状況",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "d57f88473736b4b6",
+   "jp": "[後|うし]ろの[人|ひと]に[押|お]されて[倒|たお]れた。",
+   "en": "I was pushed by the person behind me and fell over.",
+   "target": "押す",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "18bfaa92b2335465",
+   "jp": "[私|わたし]たちの[目的|もくてき]は[村|むら]を[守|まも]ることだ。",
+   "en": "Our aim is to protect the village.",
+   "target": "目的",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "03ffc3c22aee6310",
+   "jp": "[次|つぎ]は[絶対|ぜったい]に[負|ま]けない。",
+   "en": "I absolutely won't lose next time.",
+   "target": "絶対",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "b33a6a4e577f6188",
+   "jp": "[兄|あに]と[弟|おとうと]、どちらが[強|つよ]いですか。",
+   "en": "Who is stronger, your older brother or your younger brother?",
+   "target": "どちら",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "348c592ce48ec5fc",
+   "jp": "[口|くち]の[周|まわ]りにご[飯|はん]が[付|つ]いているよ。",
+   "en": "You have rice around your mouth.",
+   "target": "周り",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "6ec1af0a4fddc614",
+   "jp": "この[言葉|ことば]は[普段|ふだん]あまり[使|つか]わない。",
+   "en": "I don't usually use this word much.",
+   "target": "使う",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "576bf712e764c895",
+   "jp": "もう[少|すこ]し[我慢|がまん]してください。",
+   "en": "Please bear with it a little longer.",
+   "target": "我慢",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "92019bb45f826011",
+   "jp": "[今日|きょう]の[敵|てき]は[意外|いがい]と[弱|よわ]かった。",
+   "en": "Today's enemy was surprisingly weak.",
+   "target": "弱い",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "1a796a13e4569270",
+   "jp": "[森|もり]の[奥|おく]に[不思議|ふしぎ]な[人々|ひとびと]が[暮|く]らしている。",
+   "en": "Mysterious people live deep in the forest.",
+   "target": "人々",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "a1d7e07801e9e5cd",
+   "jp": "[疲|つか]れたので、[石|いし]に[腰|こし]を[掛|か]けた。",
+   "en": "I was tired, so I sat down on a rock.",
+   "target": "掛ける",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "ba1d4839c47f576f",
+   "jp": "[風|かぜ]が[冷|つめ]たくて、[頬|ほお]が[痛|いた]い。",
+   "en": "The wind is so cold that my cheeks hurt.",
+   "target": "頬",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "00e2a909502658ea",
+   "jp": "[来月|らいげつ]は[忙|いそが]しくなりそうです。",
+   "en": "It looks like next month will be busy.",
+   "target": "来月",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "409625630ed34e7e",
+   "jp": "この[黒|くろ]い[石|いし]は[何|なん]ですか。",
+   "en": "What is this black stone?",
+   "target": "黒い",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "5e5ae77c9ccb22e1",
+   "jp": "[彼女|かのじょ]は[花|はな]を[売|う]って[暮|く]らしている。",
+   "en": "She makes her living selling flowers.",
+   "target": "売る",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "246affd98708a7f8",
+   "jp": "[山|やま]から[冷|つめ]たい[水|みず]が[流|なが]れてくる。",
+   "en": "Cold water flows down from the mountain.",
+   "target": "流れる",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "bed48ef664933b60",
+   "jp": "[娘|むすめ]と[一緒|いっしょ]に[海|うみ]で[遊|あそ]んだ。",
+   "en": "I played at the beach with my daughter.",
+   "target": "娘",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "b928d06a32befe38",
+   "jp": "[昔|むかし]の[記憶|きおく]がふと[浮|う]かんだ。",
+   "en": "An old memory suddenly came to mind.",
+   "target": "記憶",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "506770f18b59ec81",
+   "jp": "[彼|かれ]は[手紙|てがみ]を[本|ほん]の[中|なか]に[隠|かく]した。",
+   "en": "He hid the letter inside a book.",
+   "target": "手紙",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "f8e09998ee6201fe",
+   "jp": "[夜|よる]はまだまだ[長|なが]い。",
+   "en": "The night is still young.",
+   "target": "まだまだ",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "7f613e62f7f50748",
+   "jp": "[私|わたし]に[構|かま]わず、[先|さき]に[行|い]って。",
+   "en": "Don't worry about me, go on ahead.",
+   "target": "構う",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "1e8e16c12f674e0c",
+   "jp": "[余計|よけい]な[心配|しんぱい]はしないで。",
+   "en": "Don't worry about it unnecessarily.",
+   "target": "余計",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "4d71e5dd762b46a7",
+   "jp": "[闇|やみ]の[中|なか]で[恐|おそ]ろしい[音|おと]がした。",
+   "en": "There was a terrifying sound in the darkness.",
+   "target": "恐ろしい",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "a386b41fc6c80e4d",
+   "jp": "たまに[学校|がっこう]を[休|やす]みたくなる。",
+   "en": "Now and then I feel like skipping school.",
+   "target": "たまに",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "db219181af0918aa",
+   "jp": "[扉|とびら]を[開|あ]けると、[冷|つめ]たい[風|かぜ]が[入|はい]ってきた。",
+   "en": "When I opened the door, a cold wind came in.",
+   "target": "開ける",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "21a8e02c55707878",
+   "jp": "[静|しず]かな[場所|ばしょ]で[本|ほん]を[読|よ]みたい。",
+   "en": "I want to read a book somewhere quiet.",
+   "target": "場所",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "9b77256d14d9aaad",
+   "jp": "[兄|あに]は[簡単|かんたん]には[諦|あきら]めない[人|ひと]だ。",
+   "en": "My older brother isn't someone who gives up easily.",
+   "target": "諦める",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "9b1c2b592b72aedd",
+   "jp": "[疲|つか]れたので、もう[歩|ある]けない。",
+   "en": "I'm tired, so I can't walk anymore.",
+   "target": "歩く",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "2f4663222feef819",
+   "jp": "[今日|きょう]はもう[帰|かえ]ってよろしい。",
+   "en": "You may go home now for today.",
+   "target": "よろしい",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "a6e4802aa0df905c",
+   "jp": "[廊下|ろうか]で[友達|ともだち]を[待|ま]っています。",
+   "en": "I'm waiting for my friend in the hallway.",
+   "target": "廊下",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "c48d8fe0936c88f7",
+   "jp": "[光|ひかり]が[山|やま]の[向|む]こうに[隠|かく]れた。",
+   "en": "The light disappeared behind the mountains.",
+   "target": "隠れる",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "2108e1cc0136f16e",
+   "jp": "[先生|せんせい]の[言葉|ことば]で[肩|かた]の[力|ちから]が[抜|ぬ]けた。",
+   "en": "The teacher's words helped me relax.",
+   "target": "抜ける",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "794701bd20e3f6c4",
+   "jp": "[妹|いもうと]が[子供|こども]を[生|う]んで、[家族|かぞく]が[増|ふ]えた。",
+   "en": "My little sister had a baby, and our family grew.",
+   "target": "生む",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "cc58a3b9fce611b5",
+   "jp": "[軽|かる]い[傷|きず]で[済|す]んで、よかった。",
+   "en": "I'm glad it was only a minor injury.",
+   "target": "軽い",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "9263f55fa4cf33ba",
+   "jp": "[姉|あね]は[美味|おい]しそうに[水|みず]を[飲|の]んだ。",
+   "en": "My older sister drank the water like it tasted really good.",
+   "target": "美味しい",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "0494f61c0f54d3dc",
+   "jp": "[明日|あした]、[会|あ]う[場所|ばしょ]を[決|き]めましょう。",
+   "en": "Let's decide where to meet tomorrow.",
+   "target": "場所",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "3a567f80d9dbb68c",
+   "jp": "[父|ちち]は[深|ふか]く[眠|ねむ]っている。",
+   "en": "My father is sound asleep.",
+   "target": "深い",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "f9ed038de3296871",
+   "jp": "[壁|かべ]に[黒|くろ]い[傷|きず]が[付|つ]いている。",
+   "en": "There's a black scratch on the wall.",
+   "target": "付く",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "6f9115bd25d7fba4",
+   "jp": "[娘|むすめ]は「[嫌|いや]だ」と[首|くび]を[振|ふ]った。",
+   "en": "My daughter shook her head and said, \"No!\"",
+   "target": "振る",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "2fd7eed7704de04a",
+   "jp": "[彼|かれ]は[自分|じぶん]の[夢|ゆめ]を[語|かた]った。",
+   "en": "He talked about his dreams.",
+   "target": "語る",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "b97243d65f56f8ee",
+   "jp": "[仕事|しごと]がなかなか[進|すす]まない。",
+   "en": "My work just isn't moving forward.",
+   "target": "進む",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "69830ec9caf2ab0b",
+   "jp": "そもそも[彼|かれ]の[名前|なまえ]も[知|し]らない。",
+   "en": "I don't even know his name in the first place.",
+   "target": "そもそも",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "1dc640f3207d54ee",
+   "jp": "[家族|かぞく][全員|ぜんいん]で[海|うみ]に[行|い]った。",
+   "en": "The whole family went to the beach.",
+   "target": "全員",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "5c4f7bb22738541b",
+   "jp": "[目|め]に[水|みず]が[入|はい]って[痛|いた]い。",
+   "en": "Water got in my eye and it hurts.",
+   "target": "入る",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "7d82cefeba72941d",
+   "jp": "[彼|かれ]は[少|すこ]しも[怒|おこ]る[気配|けはい]を[見|み]せなかった。",
+   "en": "He showed no sign of getting angry at all.",
+   "target": "気配",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "4aff1e4f3b43edde",
+   "jp": "[先生|せんせい]に[勉強|べんきょう]の[相談|そうだん]をしたい。",
+   "en": "I want to ask my teacher for advice about studying.",
+   "target": "相談",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "c771677a34da2066",
+   "jp": "[風|かぜ]がどんどん[強|つよ]くなった。",
+   "en": "The wind kept getting stronger.",
+   "target": "どんどん",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "89a85a4db1a86648",
+   "jp": "[練習|れんしゅう]は[大変|たいへん]だけど、[楽|たの]しい。",
+   "en": "Practice is hard, but it's fun.",
+   "target": "練習",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "f34e91fbb2f3e727",
+   "jp": "この[本|ほん]、[明日|あした]まで[借|か]りてもいい？",
+   "en": "Can I borrow this book until tomorrow?",
+   "target": "借りる",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "54fdc09e4d8cc9ac",
+   "jp": "[火|ひ]が[強|つよ]すぎて、[肉|にく]が[黒|くろ]くなった。",
+   "en": "The heat was too high, and the meat turned black.",
+   "target": "火",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "8049d70be8e54653",
+   "jp": "[満足|まんぞく]するまで[練習|れんしゅう]を[続|つづ]けた。",
+   "en": "I kept practicing until I was satisfied.",
+   "target": "満足",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "07b5e8d7913bb4a1",
+   "jp": "[先生|せんせい]は[生徒|せいと]たちに[新|あたら]しい[本|ほん]を[渡|わた]した。",
+   "en": "The teacher handed the students new books.",
+   "target": "渡す",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "cecf9f01bd6e3cf9",
+   "jp": "[妙|みょう]な[色|いろ]の[花|はな]を[見|み]つけた。",
+   "en": "I found a flower with a strange color.",
+   "target": "妙",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "a441aa9b0b4f7ef2",
+   "jp": "[姉|あね]に[今夜|こんや]の[予定|よてい]を[伝|つた]えた。",
+   "en": "I told my older sister about tonight's plans.",
+   "target": "伝える",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "e85c86c2e9de4344",
+   "jp": "そいつを[絶対|ぜったい]に[信|しん]じるな。",
+   "en": "Don't ever trust that guy.",
+   "target": "そいつ",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "b538ec53973235f4",
+   "jp": "[彼女|かのじょ]の[笑顔|えがお]は[嘘|うそ]じゃなかった。",
+   "en": "Her smile wasn't a lie.",
+   "target": "嘘",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "d8b5b85c25e55d15",
+   "jp": "[明|あか]るい[光|ひかり]が[窓|まど]から[入|はい]ってきた。",
+   "en": "Bright light came in through the window.",
+   "target": "明るい",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "2bad12032b7bd2fc",
+   "jp": "[朝|あさ]、[白|しろ]い[花|はな]が[開|ひら]いた。",
+   "en": "In the morning, a white flower opened.",
+   "target": "開く",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "81a04b44b5928a28",
+   "jp": "その[問題|もんだい]は[先生|せんせい]に[相談|そうだん]しましょう。",
+   "en": "Let's talk to the teacher about that problem.",
+   "target": "問題",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "0d4e6d77eab0d855",
+   "jp": "[去年|きょねん]、[姉|あね]が[結婚|けっこん]しました。",
+   "en": "My older sister got married last year.",
+   "target": "去年",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "55edc67b227dd3a0",
+   "jp": "[兄|あに]は[店|みせ]で[花|はな]を[売|う]る[仕事|しごと]をしている。",
+   "en": "My older brother works selling flowers at a shop.",
+   "target": "売る",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "685ef697625d46b3",
+   "jp": "[彼|かれ]は[姿|すがた]を[隠|かく]して[待|ま]っていた。",
+   "en": "He was waiting out of sight.",
+   "target": "姿",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "fdc17faeb698932b",
+   "jp": "[兄|あに]はたまに[家|いえ]に[帰|かえ]ってくる。",
+   "en": "My older brother comes home now and then.",
+   "target": "たまに",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "32c5bfb883aaa1fa",
+   "jp": "[来月|らいげつ]の[結婚|けっこん]の[準備|じゅんび]で[忙|いそが]しい。",
+   "en": "I'm busy getting ready for next month's wedding.",
+   "target": "準備",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "cb87593c2dcbbd5c",
+   "jp": "その[噂|うわさ]を[聞|き]いて、[悲|かな]しい[気持|きも]ちになった。",
+   "en": "Hearing that rumor made me feel sad.",
+   "target": "悲しい",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "ce2ce0be49b23623",
+   "jp": "[今後|こんご]の[作戦|さくせん]を[決|き]めましょう。",
+   "en": "Let's decide on our plan from here on.",
+   "target": "今後",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "eb3bd6cb088dd515",
+   "jp": "[結局|けっきょく]、[彼|かれ]は[来|こ]なかった。",
+   "en": "In the end, he didn't come.",
+   "target": "結局",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "4bb52eca9201d088",
+   "jp": "[水|みず]が[速|はや]く[流|なが]れているから、[危|あぶ]ない。",
+   "en": "The water is flowing fast, so it's dangerous.",
+   "target": "速い",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "bc95154f3584f852",
+   "jp": "[闇|やみ]の[中|なか]で、[町|まち]の[光|ひかり]が[輝|かがや]いていた。",
+   "en": "The town's lights were shining in the darkness.",
+   "target": "輝く",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "ef0d892cd46968f9",
+   "jp": "[彼女|かのじょ]は[手紙|てがみ]を[読|よ]まずに[捨|す]てた。",
+   "en": "She threw the letter away without reading it.",
+   "target": "手紙",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "9f34ddef6b8c81ce",
+   "jp": "[彼女|かのじょ]は[満足|まんぞく]そうに[笑|わら]った。",
+   "en": "She smiled with satisfaction.",
+   "target": "満足",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "0ecf968c47fdc4fc",
+   "jp": "この[本|ほん]は[短|みじか]いから、すぐ[読|よ]める。",
+   "en": "This book is short, so I can read it quickly.",
+   "target": "短い",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "a65469465424df32",
+   "jp": "[絶対|ぜったい]に[窓|まど]を[開|あ]けないでください。",
+   "en": "Absolutely do not open the window.",
+   "target": "絶対",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "df936cb61350eb23",
+   "jp": "[貴族|きぞく]たちが[王|おう]の[前|まえ]に[並|なら]んだ。",
+   "en": "The nobles lined up before the king.",
+   "target": "貴族",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "3a9779cf795232b0",
+   "jp": "[君|きみ]が[無事|ぶじ]で[本当|ほんとう]によかった。",
+   "en": "I'm really glad you're safe.",
+   "target": "無事",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "64904f218768457d",
+   "jp": "あなたを[生|う]んだ[親|おや]に[感謝|かんしゃ]してください。",
+   "en": "Be grateful to the parent who gave birth to you.",
+   "target": "生む",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "f2ff75e720b0e81b",
+   "jp": "この[地|ち]に[新|あたら]しい[町|まち]を[作|つく]ろう。",
+   "en": "Let's build a new town on this land.",
+   "target": "地",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "609937127030ad75",
+   "jp": "[後|うし]ろから[誰|だれ]かが[名前|なまえ]を[呼|よ]んだ。",
+   "en": "Someone called my name from behind.",
+   "target": "後ろ",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "2785133420d99222",
+   "jp": "その[時|とき]の[恐怖|きょうふ]は[今|いま]も[忘|わす]れられない。",
+   "en": "I still can't forget the fear I felt then.",
+   "target": "恐怖",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "f330c4fd01738064",
+   "jp": "[嘘|うそ]をついたことを[認|みと]めてください。",
+   "en": "Please admit that you lied.",
+   "target": "認める",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "40aac56d77ff5083",
+   "jp": "[突然|とつぜん]、[激|はげ]しい[痛|いた]みが[彼|かれ]を[襲|おそ]った。",
+   "en": "Suddenly, a sharp pain struck him.",
+   "target": "襲う",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "965083615910f8a5",
+   "jp": "この[石|いし]は[重|おも]すぎて、[運|はこ]べない。",
+   "en": "This stone is too heavy to carry.",
+   "target": "運ぶ",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "8b56366dd02f637d",
+   "jp": "あなたならどちらを[選|えら]びますか。",
+   "en": "Which one would you choose?",
+   "target": "どちら",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "b1785a0dc0dc09ff",
+   "jp": "[彼女|かのじょ]は[手紙|てがみ]を[読|よ]まずに[返|かえ]した。",
+   "en": "She returned the letter without reading it.",
+   "target": "返す",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "3e321869cbbf311e",
+   "jp": "[先生|せんせい]の[部屋|へや]を[利用|りよう]してもいいですか。",
+   "en": "May I use the teacher's room?",
+   "target": "利用",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "4745edfdcb91f2d6",
+   "jp": "[先|さき]ほどの[質問|しつもん]に[答|こた]えます。",
+   "en": "I'll answer the question from a little while ago.",
+   "target": "先ほど",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "9251c55fa49d659b",
+   "jp": "[学校|がっこう]を[休|やす]んだ[理由|りゆう]は[何|なん]ですか。",
+   "en": "What's the reason you were absent from school?",
+   "target": "理由",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "6d99822c2a6bd06d",
+   "jp": "[皆|みな]さん、[私|わたし]の[話|はなし]を[聞|き]いてください。",
+   "en": "Everyone, please listen to what I have to say.",
+   "target": "皆さん",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "d2fc1ae889eae9c1",
+   "jp": "[誰|だれ]がこの[窓|まど]を[開|あ]けたんですか。",
+   "en": "Who opened this window?",
+   "target": "誰",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "ac7a826ea6701290",
+   "jp": "[弟|おとうと]は[走|はし]るのが[凄|すご]く[速|はや]い。",
+   "en": "My little brother runs really fast.",
+   "target": "凄い",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "67a6619f9ee17de8",
+   "jp": "[町|まち]の[人々|ひとびと]は[彼|かれ]に[感謝|かんしゃ]した。",
+   "en": "The people of the town thanked him.",
+   "target": "人々",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "1704002739aad37c",
+   "jp": "[日本|にほん]に[来|き]た[時|とき]、[日本語|にほんご]が[分|わ]からなかった。",
+   "en": "When I came to Japan, I didn't understand Japanese.",
+   "target": "時",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "3e3ba8c414a88089",
+   "jp": "[周囲|しゅうい]に[危険|きけん]がないか[調|しら]べた。",
+   "en": "I checked whether there was any danger in the surroundings.",
+   "target": "周囲",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "4cda34c43c5430f7",
+   "jp": "[母|はは]が[服|ふく]を[用意|ようい]してくれた。",
+   "en": "My mother got my clothes ready for me.",
+   "target": "用意",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "ab88aaf6d235eac5",
+   "jp": "[練習|れんしゅう]は[苦|くる]しいけど、[楽|たの]しい。",
+   "en": "Practice is hard, but it's fun.",
+   "target": "苦しい",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "9a34c85a9438bd56",
+   "jp": "[妹|いもうと]は[顔|かお]を[両手|りょうて]で[隠|かく]した。",
+   "en": "My little sister hid her face with both hands.",
+   "target": "隠す",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "4e5b494f3c7203be",
+   "jp": "[先生|せんせい]の[笑顔|えがお]を[見|み]て[安心|あんしん]した。",
+   "en": "Seeing the teacher's smile put me at ease.",
+   "target": "安心",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "188d8f783de7f451",
+   "jp": "[後|うし]ろから[声|こえ]が[聞|き]こえた。",
+   "en": "I heard a voice from behind.",
+   "target": "後ろ",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "03e223012bbc00fa",
+   "jp": "[未来|みらい]について[考|かんが]えたことがありますか。",
+   "en": "Have you ever thought about the future?",
+   "target": "考える",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "c5c9cd50012b28e4",
+   "jp": "[使|つか]わない[物|もの]は[捨|す]てましょう。",
+   "en": "Let's throw away the things we don't use.",
+   "target": "捨てる",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "b6108600bb57f544",
+   "jp": "[噂|うわさ]はすぐ[町|まち]に[広|ひろ]がった。",
+   "en": "The rumor quickly spread through the town.",
+   "target": "噂",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "338f4f492c20db78",
+   "jp": "[魔法|まほう]の[時代|じだい]は[終|お]わった。",
+   "en": "The age of magic is over.",
+   "target": "時代",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "23105e57d9441ad0",
+   "jp": "[一体|いったい]これはいくらするんですか。",
+   "en": "How much on earth does this cost?",
+   "target": "一体",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "000669b649082b59",
+   "jp": "[戦|たたか]いの[時代|じだい]が[長|なが]く[続|つづ]いた。",
+   "en": "The age of war went on for a long time.",
+   "target": "時代",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "5032d1d4d8b1d658",
+   "jp": "[壁|かべ]が[敵|てき]の[攻撃|こうげき]を[受|う]けた。",
+   "en": "The wall took the enemy's attack.",
+   "target": "受ける",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "61b2f85f33db3a90",
+   "jp": "[少女|しょうじょ]は[海|うみ]に[向|む]かって[歩|ある]いた。",
+   "en": "The girl walked toward the sea.",
+   "target": "向かう",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "c52c1bbe8a9d601a",
+   "jp": "[席|せき]に[座|すわ]ってご[飯|はん]を[食|た]べた。",
+   "en": "I sat down in my seat and ate.",
+   "target": "席",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "552f76462033ce23",
+   "jp": "まず、[名前|なまえ]を[書|か]いてください。",
+   "en": "First, please write your name.",
+   "target": "まず",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "654286b136f8bea4",
+   "jp": "[彼女|かのじょ]の[顔|かお]は[髪|かみ]に[隠|かく]れていた。",
+   "en": "Her face was hidden behind her hair.",
+   "target": "隠れる",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "ec151d5b5ec331db",
+   "jp": "[一緒|いっしょ]に[答|こた]えを[探|さが]そう。",
+   "en": "Let's look for the answer together.",
+   "target": "探す",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "1bf25721f5ccf405",
+   "jp": "[深|ふか]い[森|もり]で[道|みち]に[迷|まよ]った。",
+   "en": "I got lost in the deep forest.",
+   "target": "深い",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "fe2355e260a04b7f",
+   "jp": "[夜|よる]まで[作戦|さくせん]を[考|かんが]えた。",
+   "en": "I thought about the strategy until night.",
+   "target": "作戦",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "22437e610229a951",
+   "jp": "[倒|たお]れた[人|ひと]を[助|たす]けた。",
+   "en": "I helped a person who had collapsed.",
+   "target": "倒れる",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "3c291e6ca13cf5af",
+   "jp": "[戦闘|せんとう]の[音|おと]が[森|もり]に[響|ひび]いた。",
+   "en": "The sounds of battle echoed through the forest.",
+   "target": "戦闘",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "09c5b32d5afd7936",
+   "jp": "[朝|あさ][早|はや]く[起|お]きることにまだ[慣|な]れない。",
+   "en": "I'm still not used to getting up early in the morning.",
+   "target": "慣れる",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "b63585f98569d985",
+   "jp": "[足|あし]が[痛|いた]くて、もう[歩|ある]けない。",
+   "en": "My feet hurt so much I can't walk anymore.",
+   "target": "痛い",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "b0b15f5b9ded9c3e",
+   "jp": "[彼女|かのじょ]の[冗談|じょうだん]にみんなが[笑|わら]った。",
+   "en": "Everyone laughed at her joke.",
+   "target": "笑う",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "54993240cec6ac38",
+   "jp": "この[機会|きかい]を[利用|りよう]しよう。",
+   "en": "Let's make use of this opportunity.",
+   "target": "利用",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "1b19b12d22b4444b",
+   "jp": "どの[時代|じだい]にも[悲|かな]しい[事件|じけん]はある。",
+   "en": "Every era has its sad incidents.",
+   "target": "時代",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "daec5a99951ad4d4",
+   "jp": "[詳|くわ]しい[説明|せつめい]は[本|ほん]に[書|か]いてある。",
+   "en": "The detailed explanation is written in the book.",
+   "target": "詳しい",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "dffe738db6f5cddf",
+   "jp": "[変|へん]な[匂|にお]いの[原因|げんいん]は[肉|にく]でした。",
+   "en": "The cause of the strange smell was the meat.",
+   "target": "原因",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "e29ecdad585ee1eb",
+   "jp": "[彼|かれ]の[答|こた]えは「いいえ」でした。",
+   "en": "His answer was \"no.\"",
+   "target": "答え",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "2eb43e31392317fd",
+   "jp": "[恐怖|きょうふ]を[隠|かく]して[笑顔|えがお]を[見|み]せた。",
+   "en": "I hid my fear and showed a smile.",
+   "target": "恐怖",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "59762f9e5749da74",
+   "jp": "[隣|となり]の[部屋|へや]の[光|ひかり]がついた。",
+   "en": "The light in the next room came on.",
+   "target": "つく",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "bcdc5da3d2189ec7",
+   "jp": "[足|あし]が[冷|つめ]たくて[眠|ねむ]れない。",
+   "en": "My feet are so cold I can't sleep.",
+   "target": "足",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "642bc8cab5f5fd8a",
+   "jp": "[彼|かれ]はいつも[準備|じゅんび]が[早|はや]い。",
+   "en": "He is always quick to get ready.",
+   "target": "準備",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "6084d7034daeb7e4",
+   "jp": "[先生|せんせい]に[頂|いただ]いた[本|ほん]を[読|よ]んでいます。",
+   "en": "I'm reading the book my teacher gave me.",
+   "target": "頂く",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "d5d016f5607f4db1",
+   "jp": "[練習|れんしゅう]すれば、きっと[上手|うま]くなるよ。",
+   "en": "If you practice, you'll definitely get better.",
+   "target": "練習",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "82d5f57ee97bae95",
+   "jp": "これを[彼女|かのじょ]に[直接|ちょくせつ][渡|わた]したい。",
+   "en": "I want to hand this to her directly.",
+   "target": "渡す",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "0e249e7b7c34cb09",
+   "jp": "[情報|じょうほう]が[少|すく]なくて[困|こま]っている。",
+   "en": "I'm stuck because there's so little information.",
+   "target": "情報",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "631d7b829f54366c",
+   "jp": "[昨日|きのう]もそいつが[店|みせ]に[来|き]た。",
+   "en": "That guy came to the shop yesterday too.",
+   "target": "そいつ",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "9aa610dab6ea321a",
+   "jp": "[今回|こんかい]だけは[許|ゆる]してあげる。",
+   "en": "I'll forgive you just this once.",
+   "target": "許す",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "df93c4ba78b54788",
+   "jp": "[報告|ほうこく]は[毎月|まいつき][行|おこな]います。",
+   "en": "Reports are made every month.",
+   "target": "行う",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "dce2677d7049efc4",
+   "jp": "[妹|いもうと]の[明|あか]るい[笑顔|えがお]が[大好|だいす]きだ。",
+   "en": "I love my little sister's bright smile.",
+   "target": "明るい",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "6d7d17b4910cdff2",
+   "jp": "[人生|じんせい]は[短|みじか]いから、[楽|たの]しもう。",
+   "en": "Life is short, so let's enjoy it.",
+   "target": "短い",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "3c3e78d2bc82581f",
+   "jp": "[彼|かれ]は[自分|じぶん]の[失敗|しっぱい]を[決|けっ]して[認|みと]めない。",
+   "en": "He never admits his own mistakes.",
+   "target": "認める",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "05681e1f5669c51c",
+   "jp": "[自然|しぜん]の[力|ちから]は[恐|おそ]ろしい。",
+   "en": "The power of nature is terrifying.",
+   "target": "自然",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "0ee3681bdf9102eb",
+   "jp": "その[命令|めいれい]は[受|う]け[入|い]れられない。",
+   "en": "I can't accept that order.",
+   "target": "受け入れる",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "029b69a6b7241616",
+   "jp": "[慣|な]れない[仕事|しごと]で[疲|つか]れた。",
+   "en": "I'm tired from work I'm not used to.",
+   "target": "慣れる",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "ba9d3754220ba27a",
+   "jp": "[毎日|まいにち][花|はな]に[水|みず]を[与|あた]えている。",
+   "en": "I give the flowers water every day.",
+   "target": "与える",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "1ef13e1c06d2526f",
+   "jp": "[武器|ぶき]はもう[必要|ひつよう]ない。",
+   "en": "Weapons aren't needed anymore.",
+   "target": "必要",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "197650c61edad072",
+   "jp": "この[店|みせ]の[肉|にく]は[味|あじ]が[最高|さいこう]だ。",
+   "en": "The meat at this shop tastes amazing.",
+   "target": "味",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "0aafed0e7b06ea9a",
+   "jp": "[明日|あした]の[予定|よてい]は[自分|じぶん]で[立|た]ててください。",
+   "en": "Please make tomorrow's plans yourself.",
+   "target": "立てる",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "a7d4a7f9923d5adc",
+   "jp": "[妹|いもうと]は[窓|まど]から[森|もり]を[眺|なが]めている。",
+   "en": "My little sister is gazing at the forest from the window.",
+   "target": "眺める",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "ae0669a12707e801",
+   "jp": "[父|ちち]は[母|はは]を[今|いま]も[愛|あい]している。",
+   "en": "My father still loves my mother.",
+   "target": "愛する",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "25d9db6325c0a311",
+   "jp": "[妹|いもうと]が[生|う]まれた[日|ひ]をよく[覚|おぼ]えている。",
+   "en": "I clearly remember the day my little sister was born.",
+   "target": "生まれる",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "c879231ff3e8ffd8",
+   "jp": "[少年|しょうねん]は[襲|おそ]ってきた[男|おとこ]から[逃|に]げた。",
+   "en": "The boy ran away from the man who attacked him.",
+   "target": "襲う",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "17736a2d60a8708b",
+   "jp": "[最近|さいきん]、[兄|あに]は[父|ちち]との[会話|かいわ]を[避|さ]けている。",
+   "en": "Lately my older brother has been avoiding talking with our father.",
+   "target": "避ける",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "d4295db5650c6a73",
+   "jp": "[彼|かれ]は[夢|ゆめ]のために[生|い]きている。",
+   "en": "He lives for his dream.",
+   "target": "生きる",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "3311c4aa5a82c369",
+   "jp": "[弟|おとうと]は[毎日|まいにち][日本語|にほんご]の[練習|れんしゅう]を[頑張|がんば]っている。",
+   "en": "My little brother works hard at practicing Japanese every day.",
+   "target": "頑張る",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "2238d7d7cbc5740f",
+   "jp": "[誰|だれ]も[彼女|かのじょ]の[噂|うわさ]を[信|しん]じなかった。",
+   "en": "Nobody believed the rumor about her.",
+   "target": "信じる",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "54ae709f1e656ce7",
+   "jp": "[昨日|きのう]のご[飯|はん]は[味|あじ]がしなかった。",
+   "en": "Yesterday's meal had no taste.",
+   "target": "味",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "bfae6bd49afd71e2",
+   "jp": "[王|おう]は[少年|しょうねん]に[新|あたら]しい[名前|なまえ]を[与|あた]えた。",
+   "en": "The king gave the boy a new name.",
+   "target": "与える",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "5923c7a7398b98be",
+   "jp": "[若|わか]い[頃|ころ]、[母|はは]は[店|みせ]で[働|はたら]いていた。",
+   "en": "When she was young, my mother worked at a shop.",
+   "target": "働く",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "1ccceb9dfa0bd398",
+   "jp": "[重|おも]い[物|もの]を[運|はこ]んで、[腰|こし]が[痛|いた]くなった。",
+   "en": "My lower back started hurting after carrying heavy things.",
+   "target": "腰",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "599c86f387bc27fa",
+   "jp": "[彼|かれ]にも[何|なに]か[事情|じじょう]があるのだろう。",
+   "en": "He probably has his own reasons, too.",
+   "target": "事情",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "a8cf7df2c531d542",
+   "jp": "[廊下|ろうか]の[窓|まど]から[光|ひかり]が[入|はい]ってくる。",
+   "en": "Light comes in through the hallway window.",
+   "target": "廊下",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "a57e40170899dff8",
+   "jp": "[結果|けっか]を[見|み]て、みんなが[驚|おどろ]いた。",
+   "en": "Everyone was surprised when they saw the result.",
+   "target": "結果",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "c2565a6306fdd5f4",
+   "jp": "[先生|せんせい]と[話|はな]す[機会|きかい]をもらった。",
+   "en": "I got a chance to talk with the teacher.",
+   "target": "機会",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "05da797b7731ad20",
+   "jp": "[白|しろ]い[石|いし]が[光|ひかり]を[放|はな]っている。",
+   "en": "The white stone is giving off light.",
+   "target": "放つ",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "1fc15b1d922cac17",
+   "jp": "この[機会|きかい]を[絶対|ぜったい]に[無駄|むだ]にしない。",
+   "en": "I will absolutely not waste this opportunity.",
+   "target": "機会",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "8f514aca77b1eedc",
+   "jp": "[勉強|べんきょう]することがまだまだ[多|おお]い。",
+   "en": "There's still a lot left to study.",
+   "target": "まだまだ",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "0b2f2fedabbb2f0b",
+   "jp": "[子供|こども]は[気配|けはい]に[気付|きづ]いて[振|ふ]り[返|かえ]った。",
+   "en": "The child sensed someone there and turned around.",
+   "target": "気配",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "5fbc7d5c1597f3f3",
+   "jp": "[苦|くる]しい[戦|たたか]いがやっと[終|お]わった。",
+   "en": "The hard fight finally ended.",
+   "target": "苦しい",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "6a1d8c44c9361958",
+   "jp": "[新|あたら]しい[生活|せいかつ]が[来月|らいげつ]から[始|はじ]まる。",
+   "en": "My new life starts next month.",
+   "target": "生活",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "385dd34af2f70c6d",
+   "jp": "[廊下|ろうか]に[白|しろ]い[花|はな]を[置|お]きました。",
+   "en": "I put white flowers in the hallway.",
+   "target": "廊下",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "2f8d668851cffe12",
+   "jp": "[友達|ともだち]と[三時|さんじ]に[会|あ]う[約束|やくそく]をした。",
+   "en": "I promised to meet my friend at three o'clock.",
+   "target": "時",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "ff2a9eae84fe5499",
+   "jp": "[去年|きょねん]、[初|はじ]めて[日本|にほん]に[行|い]きました。",
+   "en": "Last year, I went to Japan for the first time.",
+   "target": "去年",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "e11a1f8e8bed0b7b",
+   "jp": "[歩|ある]くには[距離|きょり]が[長|なが]すぎる。",
+   "en": "The distance is too long to walk.",
+   "target": "距離",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "8052bdd29a05d292",
+   "jp": "[先生|せんせい]がさっきあなたを[探|さが]していましたよ。",
+   "en": "The teacher was looking for you a moment ago.",
+   "target": "探す",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "888348c50e1ff98d",
+   "jp": "[来年|らいねん]、[日本|にほん]に[住|す]むことに[決|き]めた。",
+   "en": "I decided to live in Japan next year.",
+   "target": "決める",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "f92f52067248953a",
+   "jp": "[全|まった]く[知|し]らない[人|ひと]に[声|こえ]を[掛|か]けられた。",
+   "en": "A complete stranger spoke to me.",
+   "target": "全く",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "9fa518d0869c7a85",
+   "jp": "[皆|みな]さんはどこから[来|き]ましたか。",
+   "en": "Where did everyone come from?",
+   "target": "皆さん",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "3dc5338d1f33dc5f",
+   "jp": "その[店|みせ]は[何|なん]でも[売|う]っています。",
+   "en": "That shop sells everything.",
+   "target": "店",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "59b0d9020f42b823",
+   "jp": "[先生|せんせい]に[相談|そうだん][致|いた]します。",
+   "en": "I will consult with the teacher.",
+   "target": "致す",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "669c2c6dcc39ce26",
+   "jp": "[遅|おそ]くなって、[母|はは]に[謝|あやま]りました。",
+   "en": "I apologized to my mother for being late.",
+   "target": "謝る",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "8c30f1573bbeb604",
+   "jp": "[若|わか]い[人|ひと]がこの[町|まち]に[増|ふ]えた。",
+   "en": "There are more young people in this town now.",
+   "target": "若い",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "3789c8efd432b202",
+   "jp": "[約束|やくそく]の[時間|じかん]は[既|すで]に[過|す]ぎている。",
+   "en": "The time we agreed on has already passed.",
+   "target": "既に",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "b00831e5b77af8d3",
+   "jp": "[彼|かれ]とは[一度|いちど][会|あ]っただけです。",
+   "en": "I've only met him once.",
+   "target": "一度",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "dbcf5be71e0c8088",
+   "jp": "[失敗|しっぱい]する[覚悟|かくご]で[頑張|がんば]ります。",
+   "en": "I'll do my best, prepared to fail.",
+   "target": "覚悟",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "1ea90316cb6bf4c9",
+   "jp": "[君|きみ]の[力|ちから]を[借|か]りたい。",
+   "en": "I want to borrow your strength.",
+   "target": "借りる",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "6dada066d399785a",
+   "jp": "[昔|むかし]は[肉|にく]が[嫌|きら]いでした。",
+   "en": "I used to dislike meat.",
+   "target": "昔",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "fc8929af0dbbaaa3",
+   "jp": "[不思議|ふしぎ]な[感覚|かんかく]が[全身|ぜんしん]に[広|ひろ]がった。",
+   "en": "A strange sensation spread through my whole body.",
+   "target": "感覚",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "af30606445710a26",
+   "jp": "[部屋|へや]が[暗|くら][過|す]ぎて、[何|なに]も[見|み]えない。",
+   "en": "The room is too dark, so I can't see anything.",
+   "target": "過ぎる",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "8e87cc49cbca468f",
+   "jp": "[余|あま]りは[全部|ぜんぶ][君|きみ]にあげるよ。",
+   "en": "I'll give you all the leftovers.",
+   "target": "余り",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "240047a2c5f71b67",
+   "jp": "[妹|いもうと]はまだまだ[子供|こども]だね。",
+   "en": "My little sister is still just a kid, isn't she.",
+   "target": "まだまだ",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "23f318809d1050fd",
+   "jp": "[来月|らいげつ]、[新|あたら]しい[本|ほん]が[家|いえ]に[届|とど]く[予定|よてい]です。",
+   "en": "A new book is supposed to arrive at my house next month.",
+   "target": "届く",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "ae34824215b415a8",
+   "jp": "[問題|もんだい]から[逃|に]げないで。",
+   "en": "Don't run away from your problems.",
+   "target": "逃げる",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "a9ef9db9d9fb4c73",
+   "jp": "[武器|ぶき]を[強|つよ]く[握|にぎ]って[立|た]ち[上|あ]がった。",
+   "en": "Gripping the weapon tightly, he stood up.",
+   "target": "握る",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "7b7b2c5cbae625df",
+   "jp": "[寝|ね]ないように[頬|ほお]を[叩|たた]いた。",
+   "en": "I slapped my cheeks so I wouldn't fall asleep.",
+   "target": "頬",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "00a922990107a7f2",
+   "jp": "[我々|われわれ]は[新|あたら]しい[地|ち]を[求|もと]めて[進|すす]んだ。",
+   "en": "We pushed on in search of new land.",
+   "target": "地",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "62038484430b4b00",
+   "jp": "この[感覚|かんかく]は[前|まえ]にも[感|かん]じたことがある。",
+   "en": "I've felt this sensation before.",
+   "target": "感覚",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "00865e0d06067b32",
+   "jp": "[確認|かくにん]は[全員|ぜんいん]で[行|おこな]ってください。",
+   "en": "Please do the check with everyone together.",
+   "target": "行う",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "307d9a1e88a1ec0b",
+   "jp": "[想像|そうぞう]より[簡単|かんたん]だった。",
+   "en": "It was easier than I imagined.",
+   "target": "想像",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "75dc1537455a604b",
+   "jp": "[隣|となり]の[家|いえ]に[男|おとこ]の[子|こ]が[生|う]まれた。",
+   "en": "A baby boy was born next door.",
+   "target": "男の子",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "62efcc359e852d1a",
+   "jp": "[王子|おうじ]が[突然|とつぜん][村|むら]に[現|あらわ]れた。",
+   "en": "The prince suddenly appeared in the village.",
+   "target": "王子",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "8ea503b464562018",
+   "jp": "[王|おう][自身|じしん]が[戦|たたか]いに[参加|さんか]した。",
+   "en": "The king himself joined the battle.",
+   "target": "自身",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "22b20aefac300584",
+   "jp": "[部屋|へや]の[本|ほん]を[全部|ぜんぶ][捨|す]てた。",
+   "en": "I threw away all the books in my room.",
+   "target": "全部",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "4b12483bcb24f6c6",
+   "jp": "[春|はる]が[一番|いちばん][好|す]きです。",
+   "en": "I like spring the most.",
+   "target": "一番",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "450d4e1df108ac41",
+   "jp": "おばあさんに[毎年|まいとし][花|はな]を[送|おく]っています。",
+   "en": "I send flowers to my grandmother every year.",
+   "target": "送る",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "0668a2ca2c8d84d0",
+   "jp": "[恐|おそ]ろしい[話|はなし]を[聞|き]いて、[眠|ねむ]れなかった。",
+   "en": "After hearing a frightening story, I couldn't sleep.",
+   "target": "恐ろしい",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "f08ba95a7de15887",
+   "jp": "[今日|きょう]は[仕事|しごと]が[沢山|たくさん]あって[忙|いそが]しい。",
+   "en": "I have a lot of work today, so I'm busy.",
+   "target": "沢山",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "1054ca30dfcd1df3",
+   "jp": "[手|て]を[開|ひら]いて、[石|いし]を[見|み]せた。",
+   "en": "I opened my hand and showed the stone.",
+   "target": "開く",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "b82c5438262a210f",
+   "jp": "[遅|おそ]く[来|き]た[事|こと]を[許|ゆる]してください。",
+   "en": "Please forgive me for coming late.",
+   "target": "許す",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "06ba9c9febe0f033",
+   "jp": "[勝手|かって]に[俺|おれ]の[肉|にく]を[食|た]べるな。",
+   "en": "Don't eat my meat without asking.",
+   "target": "勝手",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "16d271e3acbed167",
+   "jp": "[友達|ともだち]は[人生|じんせい]で[大切|たいせつ]な[存在|そんざい]です。",
+   "en": "Friends are an important part of life.",
+   "target": "大切",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "1547c8d248c0fefb",
+   "jp": "この[魔法|まほう]は[子供|こども]には[難|むずか]しい。",
+   "en": "This magic is difficult for children.",
+   "target": "難しい",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "482c8669de772006",
+   "jp": "[手紙|てがみ]の[返事|へんじ]がやっと[届|とど]いた。",
+   "en": "The reply to my letter finally arrived.",
+   "target": "返事",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "79375d64b0947f53",
+   "jp": "[家族|かぞく]のために[生|い]きると[決|き]めた。",
+   "en": "I decided to live for my family.",
+   "target": "生きる",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "f4dca13f92cc4668",
+   "jp": "[全員|ぜんいん]で[作戦|さくせん]を[確認|かくにん]しよう。",
+   "en": "Let's all go over the plan together.",
+   "target": "作戦",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "6a651fef2a898a26",
+   "jp": "[炎|ほのお]が[空|そら]まで[上|あ]がった。",
+   "en": "The flames rose up to the sky.",
+   "target": "炎",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "f3ca817d9da2e549",
+   "jp": "[慌|あわ]てて[席|せき]を[立|た]った。",
+   "en": "I hurriedly got up from my seat.",
+   "target": "慌てる",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "f02013918c209b4a",
+   "jp": "[少年|しょうねん]は[魔法|まほう]で[敵|てき]を[倒|たお]した。",
+   "en": "The boy defeated the enemy with magic.",
+   "target": "倒す",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "6974396e48bee2c6",
+   "jp": "[状況|じょうきょう]が[分|わ]かったら、すぐ[連絡|れんらく]してください。",
+   "en": "Once you understand the situation, please contact me right away.",
+   "target": "状況",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "9d12b00c2105be34",
+   "jp": "[貴族|きぞく]の[息子|むすこ]は[働|はたら]いた[事|こと]がない。",
+   "en": "The noble's son has never worked.",
+   "target": "貴族",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "da1bbc2053f11f72",
+   "jp": "[強|つよ]く[押|お]すと[痛|いた]いです。",
+   "en": "It hurts when you press hard.",
+   "target": "押す",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "4ebb19883b1ab892",
+   "jp": "[僕|ぼく]たちは[学校|がっこう]に[向|む]かって[走|はし]った。",
+   "en": "We ran toward the school.",
+   "target": "向かう",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "96bf997c10125bab",
+   "jp": "[呼|よ]んでも、[誰|だれ]も[答|こた]えない。",
+   "en": "Even when I call, nobody answers.",
+   "target": "答える",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "84e064e25d40e43d",
+   "jp": "あの[連中|れんちゅう]が[村|むら]にやって[来|き]た。",
+   "en": "That bunch came to the village.",
+   "target": "連中",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "645fc51d67fe4f39",
+   "jp": "[強|つよ]い[敵|てき]を[一気|いっき]に[倒|たお]した。",
+   "en": "I defeated the strong enemy in one go.",
+   "target": "倒す",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "2057d2f181ef9f62",
+   "jp": "[戦闘|せんとう]の[後|あと]、みんなで[食事|しょくじ]をした。",
+   "en": "After the battle, everyone ate a meal together.",
+   "target": "戦闘",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "892abb96f35aa5be",
+   "jp": "それは[私|わたし]の[問題|もんだい]じゃない。",
+   "en": "That's not my problem.",
+   "target": "問題",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "7907f8ba864437f4",
+   "jp": "[王子|おうじ]は[町|まち]の[店|みせ]で[肉|にく]を[買|か]った。",
+   "en": "The prince bought meat at a shop in town.",
+   "target": "王子",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "977d62dce999a587",
+   "jp": "[次|つぎ]の[命令|めいれい]を[待|ま]っています。",
+   "en": "I'm waiting for the next order.",
+   "target": "命令",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "a7e78db0176e23c6",
+   "jp": "[母|はは]は[優|やさ]しい[表情|ひょうじょう]で[私|わたし]を[見|み]つめた。",
+   "en": "My mother gazed at me with a gentle expression.",
+   "target": "表情",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "fc262f5b47edf069",
+   "jp": "その[命令|めいれい]は[聞|き]けません。",
+   "en": "I can't obey that order.",
+   "target": "命令",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "2374268c93f5f445",
+   "jp": "[暗|くら]い[森|もり]の[中|なか]を[歩|ある]いた。",
+   "en": "I walked through the dark forest.",
+   "target": "暗い",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "f20a47b8883d57c7",
+   "jp": "[昔|むかし]の[人々|ひとびと]は[森|もり]で[生|い]きていた。",
+   "en": "People long ago lived in the forest.",
+   "target": "生きる",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "d12d47669a14bea4",
+   "jp": "[通|とお]りの[名前|なまえ]を[忘|わす]れた。",
+   "en": "I forgot the name of the street.",
+   "target": "通り",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "f5a5269e12b38006",
+   "jp": "[彼女|かのじょ]は[勢|いきお]いで[結婚|けっこん]した。",
+   "en": "She got married on impulse.",
+   "target": "勢い",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "091c00843a71d406",
+   "jp": "[今日|きょう]はとても[気持|きも]ちがいい。",
+   "en": "It feels really nice today.",
+   "target": "気持ち",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "ae3a6efda22e97af",
+   "jp": "[妙|みょう]な[夢|ゆめ]を[見|み]た。",
+   "en": "I had a strange dream.",
+   "target": "妙",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "c27c829ca5ec28b5",
+   "jp": "[原因|げんいん]を[探|さが]すのに[時間|じかん]がかかった。",
+   "en": "It took time to find the cause.",
+   "target": "原因",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "7b6312636175fa7e",
+   "jp": "[壁|かべ]の[色|いろ]を[変|か]えたい。",
+   "en": "I want to change the color of the wall.",
+   "target": "壁",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "2c9c26918c11a024",
+   "jp": "もう[少|すこ]し[時間|じかん]が[必要|ひつよう]だ。",
+   "en": "I need a little more time.",
+   "target": "必要",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "358861dc14bb4930",
+   "jp": "[彼|かれ]は[彼女|かのじょ]を[強|つよ]く[抱|だ]いた。",
+   "en": "He held her tightly in his arms.",
+   "target": "抱く",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "e9cd7b0dd371a7e2",
+   "jp": "[明日|あした]の[予定|よてい]はどちらでもいいです。",
+   "en": "Either plan for tomorrow is fine.",
+   "target": "どちら",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "58c9d3f16710f04b",
+   "jp": "[彼|かれ]は[凄|すご]い[魔法|まほう]を[見|み]せてくれた。",
+   "en": "He showed me some amazing magic.",
+   "target": "凄い",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "0fa90976449dde36",
+   "jp": "[石|いし]で[花|はな]の[形|かたち]を[作|つく]った。",
+   "en": "I made the shape of a flower out of stones.",
+   "target": "形",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "57d3ef41ee345fee",
+   "jp": "[先生|せんせい]の[説明|せつめい]はよく[分|わ]かりました。",
+   "en": "I understood the teacher's explanation well.",
+   "target": "分かる",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "b301cf415c63bb0f",
+   "jp": "[母|はは]に[何|なに]が[欲|ほ]しいか[聞|き]いた。",
+   "en": "I asked my mother what she wants.",
+   "target": "欲しい",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "e0e672242d5d215c",
+   "jp": "[新|あたら]しい[事実|じじつ]が[見|み]つかった。",
+   "en": "A new fact was found.",
+   "target": "事実",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "462b8f1449d93632",
+   "jp": "[彼|かれ]は[驚|おどろ]いた[顔|かお]で[振|ふ]り[返|かえ]った。",
+   "en": "He turned around with a surprised face.",
+   "target": "顔",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "f8120cef0ecd4d3d",
+   "jp": "[最初|さいしょ]にご[挨拶|あいさつ][致|いた]します。",
+   "en": "First, allow me to greet you.",
+   "target": "致す",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "7443ebb5a83eb8ed",
+   "jp": "[皆|みな]さん、[静|しず]かにしてください。",
+   "en": "Everyone, please be quiet.",
+   "target": "皆さん",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "9c2b5e74bc4c989e",
+   "jp": "[彼|かれ]は[黒|くろ]い[石|いし]を[指|ゆび]で[撫|な]でた。",
+   "en": "He stroked the black stone with his finger.",
+   "target": "撫でる",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "01d88c9083bc9375",
+   "jp": "[私|わたし]は[友達|ともだち]の[数|かず]が[少|すく]ないです。",
+   "en": "I don't have many friends.",
+   "target": "数",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "2b2bbcd45379e804",
+   "jp": "[彼女|かのじょ]は[目的|もくてき]のために[頑張|がんば]っている。",
+   "en": "She is working hard toward her goal.",
+   "target": "目的",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "9a9156f72308bf8b",
+   "jp": "[長|なが]い[間|あいだ]、[待|ま]っていました。",
+   "en": "I was waiting for a long time.",
+   "target": "長い",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "0d0059e62d8145b8",
+   "jp": "[彼|かれ]の[首|くび]に[赤|あか]い[傷|きず]が[見|み]えた。",
+   "en": "I could see a red wound on his neck.",
+   "target": "首",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "c4af742627e6ef50",
+   "jp": "[今日|きょう]は[気分|きぶん]が[悪|わる]いです。",
+   "en": "I feel unwell today.",
+   "target": "悪い",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "68d33281a0d36059",
+   "jp": "[先|さき]ほど[学校|がっこう]から[戻|もど]りました。",
+   "en": "I got back from school a little while ago.",
+   "target": "先ほど",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "b1afd43ee1062357",
+   "jp": "[王|おう]が[命令|めいれい]を[出|だ]した。",
+   "en": "The king gave an order.",
+   "target": "命令",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "31fe8f5f78feac43",
+   "jp": "[彼|かれ]は[危険|きけん]な[仕事|しごと]をしている。",
+   "en": "He does dangerous work.",
+   "target": "危険",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "61d9ba41895fd021",
+   "jp": "[兄|あに]に[誘|さそ]われて、[山|やま]に[行|い]った。",
+   "en": "My older brother invited me, so I went to the mountains.",
+   "target": "誘う",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "c7f7c8a05d988115",
+   "jp": "[彼女|かのじょ]は[走|はし]って[学校|がっこう]に[戻|もど]った。",
+   "en": "She ran back to school.",
+   "target": "戻る",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "2bac3d53c20069a0",
+   "jp": "[料理|りょうり]に[失敗|しっぱい]して、[母|はは]に[笑|わら]われた。",
+   "en": "I messed up the cooking and my mom laughed at me.",
+   "target": "失敗",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "39571b477c9c7ae0",
+   "jp": "[先|さき]ほど[窓|まど]の[外|そと]で[大|おお]きな[音|おと]がしました。",
+   "en": "A little while ago there was a loud noise outside the window.",
+   "target": "先ほど",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "c7f4702efafe5822",
+   "jp": "[今日|きょう]は[忙|いそが]しくて、[食事|しょくじ]をする[余裕|よゆう]もない。",
+   "en": "I'm so busy today I don't even have time to eat.",
+   "target": "余裕",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "c5989abc02b3e682",
+   "jp": "[女|おんな]の[子|こ]が[母|はは]を[探|さが]して[泣|な]いていた。",
+   "en": "A little girl was crying, looking for her mother.",
+   "target": "泣く",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "3d28add35484cd19",
+   "jp": "[明日|あした]もこの[話|はなし]を[続|つづ]けましょう。",
+   "en": "Let's continue this conversation tomorrow too.",
+   "target": "続ける",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "47231ffb594c6997",
+   "jp": "[昔|むかし]、この[村|むら]には[王|おう]が[住|す]んでいた。",
+   "en": "Long ago, a king lived in this village.",
+   "target": "昔",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "9c83e3166a46d628",
+   "jp": "[恐怖|きょうふ]で[足|あし]が[動|うご]かなかった。",
+   "en": "My legs wouldn't move from fear.",
+   "target": "恐怖",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "d3207b6f26d02e6a",
+   "jp": "[他|ほか]の[方法|ほうほう]を[考|かんが]えましょう。",
+   "en": "Let's think of another way.",
+   "target": "他",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "89b4973f9760ba26",
+   "jp": "[毎年|まいとし]、[秋|あき]に[村|むら]へ[帰|かえ]ります。",
+   "en": "Every year I go back to the village in autumn.",
+   "target": "村",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "0a212fca329186c1",
+   "jp": "[扉|とびら]を[外|はず]して、[部屋|へや]に[運|はこ]んだ。",
+   "en": "We took the door off and carried it into the room.",
+   "target": "外す",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "91199ae29b30184d",
+   "jp": "[重|おも]い[水|みず]を[山|やま]の[上|うえ]まで[運|はこ]んだ。",
+   "en": "I carried the heavy water up to the top of the mountain.",
+   "target": "運ぶ",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "361c8ae99feeb9ba",
+   "jp": "[元|もと][彼女|かのじょ]から[突然|とつぜん][連絡|れんらく]が[来|き]た。",
+   "en": "I suddenly heard from my ex-girlfriend.",
+   "target": "元",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "2497b5c73149f9c7",
+   "jp": "この[本|ほん]は[大人|おとな]が[読|よ]んでも[面白|おもしろ]い。",
+   "en": "This book is interesting even for adults.",
+   "target": "大人",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "f7e4d21a001fc111",
+   "jp": "[店|みせ]の[人|ひと]に[道|みち]を[聞|き]きました。",
+   "en": "I asked the shop clerk for directions.",
+   "target": "店",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "8a274fff59df1205",
+   "jp": "[傷|きず]の[痛|いた]みがやっと[無|な]くなった。",
+   "en": "The pain from the wound finally went away.",
+   "target": "無くなる",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "762bf31c986f3635",
+   "jp": "そんなに[悲|かな]しい[顔|かお]をしないでください。",
+   "en": "Please don't make such a sad face.",
+   "target": "悲しい",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "5eaf6be020616dbf",
+   "jp": "[私|わたし]をこの[仕事|しごと]から[外|はず]さないでください。",
+   "en": "Please don't take me off this job.",
+   "target": "外す",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "89239ee667df57e9",
+   "jp": "[色々|いろいろ]な[経験|けいけん]が[人|ひと]を[強|つよ]くする。",
+   "en": "All kinds of experiences make a person stronger.",
+   "target": "経験",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "073d078e977b048e",
+   "jp": "[俺|おれ]の[兄|あに]は[先生|せんせい]だ。",
+   "en": "My older brother is a teacher.",
+   "target": "俺",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "25249e0c63ae3cc8",
+   "jp": "[友達|ともだち]がどんどん[増|ふ]えている。",
+   "en": "I'm making more and more friends.",
+   "target": "どんどん",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "ce44ead58837e157",
+   "jp": "[冷|つめ]たい[水|みず]を[飲|の]みたい。",
+   "en": "I want to drink some cold water.",
+   "target": "飲む",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "677ac05fb819dff8",
+   "jp": "[廊下|ろうか]から[変|へん]な[音|おと]が[聞|き]こえる。",
+   "en": "I can hear a strange sound from the hallway.",
+   "target": "音",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "78c923b861e7c731",
+   "jp": "[指|ゆび]の[感覚|かんかく]が[少|すこ]しずつ[戻|もど]ってきた。",
+   "en": "The feeling in my fingers came back little by little.",
+   "target": "感覚",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "de9a556af4a818d4",
+   "jp": "[先生|せんせい]の[話|はなし]は[短|みじか]くて[助|たす]かった。",
+   "en": "I was glad the teacher's talk was short.",
+   "target": "短い",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "6efaf8544052833a",
+   "jp": "[兄|あに]の[部屋|へや]を[借|か]りて[勉強|べんきょう]した。",
+   "en": "I borrowed my brother's room to study.",
+   "target": "借りる",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "c6437ee7db75cf34",
+   "jp": "[弟|おとうと]は[足|あし]が[速|はや]い。",
+   "en": "My younger brother runs fast.",
+   "target": "速い",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "bfd1668d9effb6a2",
+   "jp": "[彼|かれ]は[困|こま]った[様子|ようす]で[黙|だま]っていた。",
+   "en": "He looked troubled and said nothing.",
+   "target": "様子",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "89912087320b311b",
+   "jp": "[部屋|へや]の[奥|おく]に[大|おお]きな[木|き]を[立|た]てた。",
+   "en": "We stood a big tree up at the back of the room.",
+   "target": "立てる",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "7dc46bc5fa2ca9df",
+   "jp": "[今夜|こんや]、[彼女|かのじょ]に[会|あ]う[約束|やくそく]がある。",
+   "en": "I've made plans to meet her tonight.",
+   "target": "今夜",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "183f602b61839e9a",
+   "jp": "[誰|だれ]を[待|ま]っているんですか。",
+   "en": "Who are you waiting for?",
+   "target": "待つ",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "3775c6de3ba8dd32",
+   "jp": "[彼|かれ]が[言|い]った[事|こと]は[嘘|うそ]だった。",
+   "en": "What he said was a lie.",
+   "target": "事",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "290a893296c5122a",
+   "jp": "[指|ゆび]の[傷|きず]がまだ[痛|いた]い。",
+   "en": "The cut on my finger still hurts.",
+   "target": "傷",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "7177f2f1941fdca1",
+   "jp": "[子供|こども]たちが[石|いし]で[小|ちい]さい[家|いえ]を[作|つく]った。",
+   "en": "The children built a little house out of stones.",
+   "target": "作る",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "feb387f1ae9de6c1",
+   "jp": "[彼|かれ]はゆっくりと[廊下|ろうか]を[進|すす]んだ。",
+   "en": "He moved slowly down the hallway.",
+   "target": "進む",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "84165b76cca07d92",
+   "jp": "[人|ひと]が[多|おお]くて、[席|せき]が[足|た]りない。",
+   "en": "There are so many people that there aren't enough seats.",
+   "target": "席",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "48e1bee3ec066462",
+   "jp": "[今日|きょう]は[何|なに]を[着|き]ようかな。",
+   "en": "I wonder what I should wear today.",
+   "target": "着る",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "75fc033c986bc468",
+   "jp": "[彼|かれ]はいつも[場|ば]の[空気|くうき]を[読|よ]まない。",
+   "en": "He never reads the room.",
+   "target": "場",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "4128726922261601",
+   "jp": "[部屋|へや]の[中|なか]を[全部|ぜんぶ][調|しら]べた。",
+   "en": "I searched the whole room.",
+   "target": "調べる",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "6758216181769646",
+   "jp": "[最近|さいきん]、[友達|ともだち]と[全然|ぜんぜん][会|あ]っていない。",
+   "en": "I haven't seen my friends at all lately.",
+   "target": "最近",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "076f48dbc9dafe54",
+   "jp": "[壁|かべ]の[後|うし]ろに[隠|かく]れた。",
+   "en": "I hid behind the wall.",
+   "target": "壁",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "b215973e823ec8dd",
+   "jp": "「[分|わ]かった」と[弟|おとうと]は[頷|うなず]いた。",
+   "en": "\"Got it,\" my little brother said with a nod.",
+   "target": "頷く",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "19d7310a5ae0f4d3",
+   "jp": "[危険|きけん]を[避|さ]けるために、ここで[待|ま]とう。",
+   "en": "Let's wait here to avoid danger.",
+   "target": "避ける",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "e1e64a2fb65dc625",
+   "jp": "[毎日|まいにち]、[同|おな]じ[距離|きょり]を[走|はし]っている。",
+   "en": "I run the same distance every day.",
+   "target": "距離",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "502a7d164b4c039b",
+   "jp": "[父|ちち]の[髪|かみ]はもう[白|しろ]い。",
+   "en": "My father's hair is already white.",
+   "target": "髪",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "da3488db86e1bc6e",
+   "jp": "[少年|しょうねん]は[痛|いた]い[足|あし]をそっと[撫|な]でた。",
+   "en": "The boy gently rubbed his sore leg.",
+   "target": "撫でる",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "5352c62bc24654a1",
+   "jp": "[彼|かれ]の[表情|ひょうじょう]が[急|きゅう]に[暗|くら]くなった。",
+   "en": "His expression suddenly darkened.",
+   "target": "暗い",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "c623563da3e588c0",
+   "jp": "[火|ひ]を[眺|なが]めながら、[昔|むかし]の[話|はなし]をした。",
+   "en": "We talked about the old days while gazing at the fire.",
+   "target": "眺める",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "17827433ced95260",
+   "jp": "すみません、そこは[私|わたし]の[席|せき]です。",
+   "en": "Excuse me, that's my seat.",
+   "target": "席",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "816ad63f212e266b",
+   "jp": "[彼|かれ]は[恐|おそ]ろしい[顔|かお]で[私|わたし]を[見|み]た。",
+   "en": "He looked at me with a terrifying face.",
+   "target": "恐ろしい",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "289aa3ab4906470d",
+   "jp": "もう[少|すこ]し[速|はや]く[歩|ある]いてください。",
+   "en": "Please walk a little faster.",
+   "target": "速い",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "1cef92da2e15c3f3",
+   "jp": "[原因|げんいん]が[分|わ]かるまで、ここを[離|はな]れないで。",
+   "en": "Don't leave here until we know the cause.",
+   "target": "原因",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "fd9c49b1c6f7e634",
+   "jp": "[彼|かれ]は[僕|ぼく]の[肩|かた]を[軽|かる]く[叩|たた]いた。",
+   "en": "He gave my shoulder a light pat.",
+   "target": "軽い",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "fac2b75fa1214e3f",
+   "jp": "いい[機会|きかい]だから、[一緒|いっしょ]に[行|い]こう。",
+   "en": "It's a good opportunity, so let's go together.",
+   "target": "機会",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "08cd8fef0a337b6a",
+   "jp": "[連中|れんちゅう]は[武器|ぶき]を[持|も]っているから[危|あぶ]ない。",
+   "en": "Those guys are carrying weapons, so they're dangerous.",
+   "target": "連中",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "2f4019ca90091dd7",
+   "jp": "[君|きみ]のことは[絶対|ぜったい]に[忘|わす]れない。",
+   "en": "I'll never forget you.",
+   "target": "君",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "a0dc4dc3d9818b72",
+   "jp": "どちらがよろしいですか。",
+   "en": "Which one would you prefer?",
+   "target": "よろしい",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "ecf3bd731ba4f375",
+   "jp": "[床|ゆか]に[武器|ぶき]を[立|た]てて[座|すわ]った。",
+   "en": "I stood my weapon on the floor and sat down.",
+   "target": "立てる",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "2edf3d18d19127d2",
+   "jp": "[連中|れんちゅう]は[夜|よる]に[店|みせ]を[襲|おそ]った。",
+   "en": "That gang attacked the shop at night.",
+   "target": "襲う",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "b70fad9be5b1ccbc",
+   "jp": "[冷|つめ]たい[水|みず]にも[体|からだ]が[慣|な]れてきた。",
+   "en": "My body has gotten used to the cold water too.",
+   "target": "慣れる",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "1d4ad525ee7fd380",
+   "jp": "[一度|いちど][決|き]めたことは[最後|さいご]までやる。",
+   "en": "Once I decide something, I see it through to the end.",
+   "target": "一度",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "7011732a6997334c",
+   "jp": "その[作戦|さくせん]は[危険|きけん]すぎる。",
+   "en": "That plan is too dangerous.",
+   "target": "作戦",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "d24c4f908b400628",
+   "jp": "[息|いき]が[苦|くる]しくて、もう[走|はし]れない。",
+   "en": "I'm so out of breath that I can't run anymore.",
+   "target": "苦しい",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "b2ebcd1f753f8d94",
+   "jp": "[来年|らいねん]はもっと[頑張|がんば]ります。",
+   "en": "I'll work even harder next year.",
+   "target": "頑張る",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "348615323f83b8b9",
+   "jp": "[結局|けっきょく]、[全部|ぜんぶ][自分|じぶん]でやった。",
+   "en": "In the end, I did it all myself.",
+   "target": "結局",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "190b2eeaef35e189",
+   "jp": "[急|きゅう]に[部屋|へや]の[光|ひかり]が[消|き]えた。",
+   "en": "Suddenly the light in the room went out.",
+   "target": "急",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "263afff3889f6a3b",
+   "jp": "[森|もり]に[火|ひ]を[付|つ]けたのは[誰|だれ]だ。",
+   "en": "Who set fire to the forest?",
+   "target": "付ける",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "75466df6d01a2070",
+   "jp": "そんな[嘘|うそ]、[誰|だれ]も[信|しん]じないよ。",
+   "en": "Nobody will believe a lie like that.",
+   "target": "嘘",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "5ae15b0775c3b030",
+   "jp": "[明日|あした]は[多分|たぶん][忙|いそが]しいです。",
+   "en": "I'll probably be busy tomorrow.",
+   "target": "多分",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "7c6fa40d0a9f848a",
+   "jp": "[俺|おれ]は[絶対|ぜったい]に[夢|ゆめ]を[捨|す]てない。",
+   "en": "I'll never give up on my dream.",
+   "target": "捨てる",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "777185939d3adcea",
+   "jp": "[妹|いもうと]は[構|かま]ってほしくて[泣|な]いた。",
+   "en": "My little sister cried because she wanted attention.",
+   "target": "構う",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "4df287188a65379f",
+   "jp": "[事件|じけん]が[終|お]わる[気配|けはい]はまだない。",
+   "en": "There's still no sign of the incident ending.",
+   "target": "気配",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "961777356c8fa818",
+   "jp": "[彼女|かのじょ]は[何|なに]を[狙|ねら]っているんだろう。",
+   "en": "I wonder what she's after.",
+   "target": "狙う",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "dd4c8dd814c8e46e",
+   "jp": "[彼|かれ]の[背中|せなか]には[大|おお]きな[傷|きず]がある。",
+   "en": "He has a big scar on his back.",
+   "target": "傷",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "854ce9fa94e28b92",
+   "jp": "[君|きみ]が[望|のぞ]むなら、[一緒|いっしょ]に[行|い]くよ。",
+   "en": "If you want, I'll go with you.",
+   "target": "望む",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "79efdacc850036e9",
+   "jp": "[少年|しょうねん]は[震|ふる]える[手|て]で[手紙|てがみ]を[渡|わた]した。",
+   "en": "The boy handed over the letter with trembling hands.",
+   "target": "渡す",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "41ae1a95563b5590",
+   "jp": "[腕|うで]から[血|ち]が[流|なが]れている。",
+   "en": "Blood is flowing from my arm.",
+   "target": "流れる",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "e8915614dc02aafd",
+   "jp": "[窓|まど]を[外|はず]すのは[簡単|かんたん]です。",
+   "en": "Removing the window is easy.",
+   "target": "外す",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "96bb72b62c305783",
+   "jp": "[痛|いた]みを[我慢|がまん]できなかった。",
+   "en": "I couldn't bear the pain.",
+   "target": "我慢",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "b440366808e9c3a2",
+   "jp": "[森|もり]から[人々|ひとびと]が[逃|に]げてきた。",
+   "en": "People came running out of the forest.",
+   "target": "人々",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "db877b7136f9ca98",
+   "jp": "この[水|みず]は[熱|あつ]すぎて[飲|の]めない。",
+   "en": "This water is too hot to drink.",
+   "target": "熱い",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "6ee706c2d1ab47e9",
+   "jp": "その[格好|かっこう]だと、[先生|せんせい]に[怒|おこ]られるよ。",
+   "en": "Dressed like that, you'll get scolded by the teacher.",
+   "target": "格好",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "2ac149a97ad88ad6",
+   "jp": "[頭|あたま]から[血|ち]が[流|なが]れている。",
+   "en": "Blood is flowing from his head.",
+   "target": "流れる",
+   "tier": "struggle",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "157351e228c08bef",
+   "jp": "[風|かぜ]が[強|つよ]くて、[火|ひ]が[点|つ]かない。",
+   "en": "The wind is so strong that the fire won't light.",
+   "target": "火",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "5aa9cfd3e9df58ba",
+   "jp": "[昨夜|ゆうべ]は[怖|こわ]くて[眠|ねむ]れなかった。",
+   "en": "Last night I was too scared to sleep.",
+   "target": "眠る",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "e95c7d74c5a4afe9",
+   "jp": "どこかから[火|ひ]の[匂|にお]いがする。",
+   "en": "I smell fire coming from somewhere.",
+   "target": "火",
+   "tier": "new",
+   "created_at": "2026-12-06T04:16:35Z"
+  },
+  {
+   "id": "4f69f0db9b08977d",
+   "jp": "[家|いえ]の[後|うし]ろに[回|まわ]って、[窓|まど]から[入|はい]った。",
+   "en": "I went around to the back of the house and got in through the window.",
+   "target": "回る",
+   "tier": "mid",
+   "created_at": "2026-12-06T04:16:35Z"
   }
  ]
 }
